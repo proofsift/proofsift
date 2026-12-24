@@ -1,6 +1,6 @@
 ---
 title: "Password Manager Breach History: What LastPass, 1Password, Bitwarden and Others Disclosed (2021 to 2026)"
-seoTitle: "Password Manager Breach History: LastPass, 1Password, Bitwarden"
+seoTitle: "Password Manager Breaches: LastPass, 1Password & More"
 description: "What each password manager incident exposed, from LastPass 2022 to 1Password 2026, from vendor notices, a UK regulator and third-party security research."
 slug: password-manager-breach-history
 date: 2026-12-17

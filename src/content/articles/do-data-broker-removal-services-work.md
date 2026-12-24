@@ -1,7 +1,7 @@
 ---
 title: "Do Data Broker Removal Services Work? What the Two Studies Show"
-seoTitle: "Do Data Broker Removal Services Work? What Two Studies Show"
-description: "Two studies tested paid data-removal services. What each can and cannot prove, free options including California's DROP, and what to check first."
+seoTitle: "Do Data Broker Removal Services Work? Study Results"
+description: "Consumer Reports found 35% of profiles removed (4%–68% by service); a 2025 study found 48.2%. What works, what doesn't, and free options like DROP."
 slug: do-data-broker-removal-services-work
 date: 2026-12-10
 updated: 2026-12-21

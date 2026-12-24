@@ -1,6 +1,6 @@
 ---
 title: "Who Owns Your VPN? Parent Companies, Jurisdictions and What Ownership Can't Tell You"
-seoTitle: "Who Owns Your VPN? Parent Companies and Jurisdictions"
+seoTitle: "Who Owns Your VPN? Parent Companies & Jurisdictions"
 description: "Who owns ExpressVPN, NordVPN, Surfshark, Proton VPN, Mullvad and others? A dated, source-by-source table, plus what ownership matters for and cannot prove."
 slug: who-owns-your-vpn
 date: 2026-12-10

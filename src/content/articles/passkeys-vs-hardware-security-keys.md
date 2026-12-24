@@ -1,6 +1,7 @@
 ---
 title: "Passkeys vs Hardware Security Keys: How They Work and Which to Use"
-description: "Passkeys and hardware security keys both use FIDO2 and resist phishing. How each works, how recovery differs, and which fits you, with sources."
+seoTitle: "Passkeys vs Hardware Security Keys: Synced vs Physical"
+description: "Synced passkeys vs device-bound hardware security keys: compare FIDO2 phishing resistance, cloud sync, recovery risk and when physical keys win."
 slug: passkeys-vs-hardware-security-keys
 date: 2026-12-10
 author: "ProofSift Research"

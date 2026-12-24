@@ -1,0 +1,145 @@
+[
+  {
+    "brand": "CyberGhost",
+    "parent": "Kape Technologies PLC",
+    "operating_company_and_stated_jurisdiction": "CyberGhost S.R.L., Romania (founded in Bucharest per the 2017 deal announcement)",
+    "ownership_change_as_stated": "Acquisition announced March 14, 2017 by Crossrider plc. Crossrider renamed itself Kape Technologies plc, with the new name trading from March 13, 2018 (Kape's own March 7, 2018 announcement)",
+    "source_as_cited": "Crossrider RNS; Crossrider RNS, name change; CyberGhost support page naming Kape",
+    "source_urls": [
+      "https://www.investegate.co.uk/announcement/rns/kape-technologies--kape/acquisition/4571358",
+      "https://www.investegate.co.uk/announcement/rns/kape-technologies--kape/change-of-name-to-kape-technologies-plc/4976680",
+      "https://support.cyberghostvpn.com/hc/en-us/articles/213902949-Is-Personal-Data-Communicated-to-Third-Parties"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/who-owns-your-vpn/",
+    "last_verified": "2026-12-10",
+    "article_table_line": 34
+  },
+  {
+    "brand": "ExpressVPN",
+    "parent": "Kape Technologies PLC (\"ultimate holding company\")",
+    "operating_company_and_stated_jurisdiction": "Express Technologies Ltd., British Virgin Islands",
+    "ownership_change_as_stated": "Announced September 13, 2021. Kape's December 15, 2021 announcement said completion was expected on December 16, 2021. Kape's 2021 Annual Report gives December 15, 2021 as the completion date.",
+    "source_as_cited": "Kape RNS, completion of ExpressVPN acquisition (December 15, 2021); Kape Annual Report 2021; ExpressVPN privacy policy",
+    "source_urls": [
+      "https://markets.ft.com/data/announce/full?dockey=1323-15252660-66SN2KATFQKNSP9S93T24OP9R0",
+      "https://www.annualreports.com/HostedData/AnnualReports/PDF/LSE_KAPE_2021.pdf",
+      "https://www.expressvpn.com/privacy-policy"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/who-owns-your-vpn/",
+    "last_verified": "2026-12-10",
+    "article_table_line": 35
+  },
+  {
+    "brand": "Hotspot Shield",
+    "parent": "Point Wild (holding company formed by the December 2024 merger of Pango Group and Total Security)",
+    "operating_company_and_stated_jurisdiction": "Hotspot Shield's terms (last updated October 31, 2024) name Anchorfree, LLC (Boston, Massachusetts, USA) or Pango GmbH, \"depending on where you make your purchase\"",
+    "ownership_change_as_stated": "Merger announced December 12, 2024",
+    "source_as_cited": "Point Wild release; Hotspot Shield terms",
+    "source_urls": [
+      "https://www.prnewswire.com/news-releases/pango-group-merges-with-total-security-combined-company-rebranded-point-wild-302330290.html",
+      "https://www.hotspotshield.com/terms/"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/who-owns-your-vpn/",
+    "last_verified": "2026-12-10",
+    "article_table_line": 36
+  },
+  {
+    "brand": "IPVanish",
+    "parent": "Ziff Davis, Inc.",
+    "operating_company_and_stated_jurisdiction": "Operator named only as \"IPVanish\" in its policy; EU representative is J2 Global Ireland",
+    "ownership_change_as_stated": "Date not stated in the filings we read. Ziff Davis's fiscal 2019 annual report (then filed as J2 Global) already lists IPVanish among its brands",
+    "source_as_cited": "Ziff Davis 10-K, fiscal 2025; J2 Global 10-K, fiscal 2019; IPVanish privacy policy",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000005/zd-20251231.htm",
+      "https://www.sec.gov/Archives/edgar/data/1084048/000108404820000012/jcom2019123110-k.htm",
+      "https://www.ipvanish.com/privacy-policy/"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/who-owns-your-vpn/",
+    "last_verified": "2026-12-10",
+    "article_table_line": 37
+  },
+  {
+    "brand": "Mullvad",
+    "parent": "Amagicom AB, which Mullvad says is 100% owned by its two founders",
+    "operating_company_and_stated_jurisdiction": "Mullvad VPN AB, Gothenburg, Sweden",
+    "ownership_change_as_stated": "None found",
+    "source_as_cited": "Mullvad about page",
+    "source_urls": [
+      "https://mullvad.net/en/about"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/who-owns-your-vpn/",
+    "last_verified": "2026-12-10",
+    "article_table_line": 38
+  },
+  {
+    "brand": "NordVPN",
+    "parent": "Nord Security",
+    "operating_company_and_stated_jurisdiction": "nordvpn S.A., Panama City, Panama. Nord says its parent is based in the Netherlands",
+    "ownership_change_as_stated": "Merger with Surfshark announced February 2, 2022",
+    "source_as_cited": "NordVPN privacy policy (updated August 9, 2026); NordVPN support",
+    "source_urls": [
+      "https://nordvpn.com/privacy-policy/",
+      "https://support.nordvpn.com/hc/en-us/articles/19441152966161-Where-is-NordVPN-based"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/who-owns-your-vpn/",
+    "last_verified": "2026-12-10",
+    "article_table_line": 39
+  },
+  {
+    "brand": "Private Internet Access (PIA)",
+    "parent": "Kape Technologies PLC",
+    "operating_company_and_stated_jurisdiction": "PIA Private Internet Access, Inc., Denver, Colorado, USA",
+    "ownership_change_as_stated": "Announced November 19, 2019. Kape's December 13, 2019 announcement says completion of the LTMI Holdings acquisition (PIA's holding company) \"will occur on 16 December 2019\"",
+    "source_as_cited": "Kape RNS, proposed acquisition; Kape RNS, completion; PIA privacy policy",
+    "source_urls": [
+      "https://www.investegate.co.uk/announcement/rns/kape-technologies--kape/proposed-acquisition-of-private-internet-access/5976643",
+      "https://shareprices.com/rns/completion-of-private-internet-access-acquisition-2f1bbpdll3acrd5/",
+      "https://www.privateinternetaccess.com/pages/privacy-policy"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/who-owns-your-vpn/",
+    "last_verified": "2026-12-10",
+    "article_table_line": 40
+  },
+  {
+    "brand": "Proton VPN",
+    "parent": "Proton AG, whose primary shareholder is the Proton Foundation (non-profit)",
+    "operating_company_and_stated_jurisdiction": "Proton AG, Geneva, Switzerland",
+    "ownership_change_as_stated": "Foundation structure announced June 17, 2024",
+    "source_as_cited": "Proton blog; Proton about",
+    "source_urls": [
+      "https://proton.me/blog/proton-non-profit-foundation",
+      "https://proton.me/about"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/who-owns-your-vpn/",
+    "last_verified": "2026-12-10",
+    "article_table_line": 41
+  },
+  {
+    "brand": "Surfshark",
+    "parent": "Shares a holding company with Nord Security",
+    "operating_company_and_stated_jurisdiction": "Surfshark B.V., Amsterdam, Netherlands (KvK number as stated by Surfshark: 81967985)",
+    "ownership_change_as_stated": "Merger announced February 2, 2022",
+    "source_as_cited": "Merger release; Surfshark about",
+    "source_urls": [
+      "https://www.prnewswire.com/news-releases/nord-security-and-surfshark-join-forces-to-strengthen-positions-in-the-cybersecurity-industry-301473286.html",
+      "https://surfshark.com/about-us"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/who-owns-your-vpn/",
+    "last_verified": "2026-12-10",
+    "article_table_line": 42
+  },
+  {
+    "brand": "ZenMate",
+    "parent": "Kape Technologies",
+    "operating_company_and_stated_jurisdiction": "Previously owned by ZenGuard GmbH",
+    "ownership_change_as_stated": "Kape bought 100% in October 2018. ZenMate's own site says its developers are \"joining forces with CyberGhost VPN\": from March 16, 2023 the service is provided through CyberGhost's apps, and ZenMate's apps were supported until May 1, 2023",
+    "source_as_cited": "ZenMate release; ZenMate announcement",
+    "source_urls": [
+      "https://www.prnewswire.com/news-releases/zenmate-acquired-by-kape-technologies-300731900.html",
+      "https://zenmate.com/blog/zenmate-changes"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/who-owns-your-vpn/",
+    "last_verified": "2026-12-10",
+    "article_table_line": 43
+  }
+]

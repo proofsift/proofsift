@@ -22,6 +22,8 @@ Most cybersecurity review sites recycle vendor marketing and hide how their rank
 
 Browse all articles in [`src/content/articles/`](src/content/articles/) or read them live at **[proofsift.com](https://proofsift.com/)**.
 
+More machine-readable comparison tables (password manager incidents, VPN ownership, VPN audit scope, people-search opt-outs and Mac antivirus lab awards) are collected in [`datasets/`](datasets/), each as CSV and JSON with source links and the date each article was last checked.
+
 ## Why this repository is public
 
 We publish the full site source and datasets here for transparency:

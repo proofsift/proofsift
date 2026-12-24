@@ -1,7 +1,7 @@
 ---
 title: "CPTS vs OSCP vs PNPT: Exam Format, Cost and Which Pentest Cert to Take"
 seoTitle: "CPTS vs OSCP vs PNPT: Exam Format, Cost and Which to Take"
-description: "HTB CPTS, OffSec OSCP+ and TCM Security PNPT compared from official pages: exam format, report rules, prices, renewal, and the Dec 2026 OSCP+ scoring change."
+description: "HTB CPTS, OffSec OSCP+ and TCM Security PNPT compared: exam format, report rules, prices, renewal, and the Dec 2026 OSCP+ scoring change."
 slug: cpts-vs-oscp-vs-pnpt
 date: 2026-12-10
 author: "ProofSift Research"

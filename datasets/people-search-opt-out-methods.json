@@ -1,0 +1,133 @@
+[
+  {
+    "site": "Spokeo",
+    "page_read": "Live opt-out page",
+    "what_it_asks_for": "Profile URL and email",
+    "email_confirmation": "Yes",
+    "stated_timing": "\"24-48 hours\"",
+    "source_urls": [
+      "https://www.spokeo.com/optout"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/how-to-remove-yourself-from-people-search-sites/",
+    "last_verified": "2026-12-17",
+    "article_table_line": 66
+  },
+  {
+    "site": "Whitepages",
+    "page_read": "Live privacy rights page (updated Dec 2, 2026)",
+    "what_it_asks_for": "Listing URL and phone number in the automated tool; or a web form or email",
+    "email_confirmation": "Not stated",
+    "stated_timing": "CCPA opt-out requests \"may take up to 15 days\"",
+    "source_urls": [
+      "https://www.whitepages.com/opt-out",
+      "https://www.whitepages.com/suppression-requests"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/how-to-remove-yourself-from-people-search-sites/",
+    "last_verified": "2026-12-17",
+    "article_table_line": 67
+  },
+  {
+    "site": "BeenVerified",
+    "page_read": "Live support article (updated Jan 6, 2026)",
+    "what_it_asks_for": "Select your record in its opt-out search",
+    "email_confirmation": "Yes, verification link",
+    "stated_timing": "\"In most cases\" 24 hours after processing",
+    "source_urls": [
+      "https://support.beenverified.com/hc/en-us/articles/222411908-How-do-I-remove-my-name-from-BeenVerified-s-people-search-results"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/how-to-remove-yourself-from-people-search-sites/",
+    "last_verified": "2026-12-17",
+    "article_table_line": 68
+  },
+  {
+    "site": "PeopleConnect (Intelius, TruthFinder, Instant Checkmate, US Search)",
+    "page_read": "Live Suppression Center",
+    "what_it_asks_for": "Email address",
+    "email_confirmation": "Yes, verification link",
+    "stated_timing": "Not stated",
+    "source_urls": [
+      "https://suppression.peopleconnect.us/login",
+      "https://www.intelius.com/opt-out"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/how-to-remove-yourself-from-people-search-sites/",
+    "last_verified": "2026-12-17",
+    "article_table_line": 69
+  },
+  {
+    "site": "MyLife",
+    "page_read": "Live public profile FAQ",
+    "what_it_asks_for": "Claim your profile with \"YES, this is me!\", or phone",
+    "email_confirmation": "Not stated",
+    "stated_timing": "Not stated; phone route \"a service fee may apply\"",
+    "source_urls": [
+      "https://www.mylife.com/faq.pub"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/how-to-remove-yourself-from-people-search-sites/",
+    "last_verified": "2026-12-17",
+    "article_table_line": 70
+  },
+  {
+    "site": "USPhoneBook",
+    "page_read": "Live opt-out page",
+    "what_it_asks_for": "Name and email, captcha, then a form",
+    "email_confirmation": "Yes",
+    "stated_timing": "\"Please allow 3 days\"",
+    "source_urls": [
+      "https://www.usphonebook.com/opt-out"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/how-to-remove-yourself-from-people-search-sites/",
+    "last_verified": "2026-12-17",
+    "article_table_line": 71
+  },
+  {
+    "site": "FastPeopleSearch",
+    "page_read": "Live opt-out page",
+    "what_it_asks_for": "Name and email, captcha, then a form",
+    "email_confirmation": "Yes",
+    "stated_timing": "\"Please allow 3 days\"",
+    "source_urls": [
+      "https://www.fastpeoplesearch.com/optout"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/how-to-remove-yourself-from-people-search-sites/",
+    "last_verified": "2026-12-17",
+    "article_table_line": 72
+  },
+  {
+    "site": "TruePeopleSearch",
+    "page_read": "Live opt-out notice (updated Jan 1, 2025; checked Dec 17, 2026)",
+    "what_it_asks_for": "Online opt-out form or phone",
+    "email_confirmation": "Not stated",
+    "stated_timing": "Not stated",
+    "source_urls": [
+      "https://www.truepeoplesearch.com/do-not-sell"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/how-to-remove-yourself-from-people-search-sites/",
+    "last_verified": "2026-12-17",
+    "article_table_line": 73
+  },
+  {
+    "site": "Nuwber",
+    "page_read": "Archived copy, March 9, 2026",
+    "what_it_asks_for": "Not shown in the archived copy; email",
+    "email_confirmation": "Yes, removal link by email",
+    "stated_timing": "\"Up to 48 hours\" (as of March 9, 2026)",
+    "source_urls": [
+      "https://nuwber.com/removal/link",
+      "https://web.archive.org/web/20260309172446/https://nuwber.com/removal/link"
+    ],
+    "proofsift_article_url": "https://proofsift.com/articles/how-to-remove-yourself-from-people-search-sites/",
+    "last_verified": "2026-12-17",
+    "article_table_line": 74
+  },
+  {
+    "site": "Radaris",
+    "page_read": "Could not be read",
+    "what_it_asks_for": "Unknown",
+    "email_confirmation": "Unknown",
+    "stated_timing": "Unknown",
+    "source_urls": [],
+    "proofsift_article_url": "https://proofsift.com/articles/how-to-remove-yourself-from-people-search-sites/",
+    "last_verified": "2026-12-17",
+    "article_table_line": 75
+  }
+]

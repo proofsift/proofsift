@@ -1,7 +1,7 @@
 ---
 title: "Is Hack The Box Academy Worth It? Academy vs VIP+ and What a CPTS Route Costs (Dec 2026)"
-seoTitle: "Is Hack The Box Academy Worth It? Academy vs VIP+ and CPTS Cost"
-description: "Hack The Box Academy, VIP+ and PRO compared from HTB's own pages: free tier, student plan, cubes vs monthly vs annual, and the cost to reach the CPTS exam."
+seoTitle: "Is Hack The Box Academy Worth It? Labs, VIP+ & Cost"
+description: "Is Hack The Box free or paid? Compare HTB Academy vs Labs (VIP+ and PRO), student pricing, cubes vs subscriptions, and what the CPTS route costs."
 slug: hack-the-box-academy-worth-it
 date: 2026-12-10
 author: "ProofSift Research"
