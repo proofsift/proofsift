@@ -5,11 +5,11 @@ kind: legal
 legalReviewed: true
 ---
 
-*Last updated: December 21, 2026*
+*Last updated: December 24, 2026*
 
 ## The short version
 
-**Some links on {{BRAND}} are affiliate links.** If you buy through one, the company may pay us a commission. You pay the same price either way. We are paid by Optery and RoboForm today, and both are listed below.
+**Some links on {{BRAND}} are affiliate links.** If you buy through one, the company may pay us a commission. You pay the same price either way. We are paid by Optery, RoboForm and Sophos today, and all three are listed below.
 
 No company pays us for coverage, rankings or reviews.
 
@@ -58,6 +58,7 @@ Prices, discounts and plan features change often. When an article mentions them,
 |---|---|
 | Optery (data-broker removal) | PartnerStack |
 | RoboForm (password manager) | Everflow |
+| Sophos Home and HitmanPro (antivirus) | Partnerize |
 
 Commission rates differ by product and can change. Being in a program does not mean the company endorses {{BRAND}}.
 

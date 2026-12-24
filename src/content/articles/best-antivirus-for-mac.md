@@ -4,18 +4,17 @@ seoTitle: "Best Antivirus for Mac (2026): Lab Awards and XProtect"
 description: "Do Macs need antivirus? What macOS protects on its own, 2026 AV-TEST and AV-Comparatives Mac award status, and official prices for paid options."
 slug: best-antivirus-for-mac
 date: 2026-12-21
+updated: 2026-12-24
 author: "ProofSift Research"
 target_query: "best antivirus for mac"
 category: "Antivirus & Endpoint"
-affiliateDisclosure: false
+affiliateDisclosure: true
 testing: research-based
 lastChecked: 2026-12-21
 draft: false
 ---
 
 > This guide is research-based. It uses Apple's Platform Security guide and Mac support pages, third-party lab award statuses from AV-TEST and AV-Comparatives, and the vendors' own pricing and support pages, all read on **December 21, 2026**. We did not install or test any Mac antivirus ourselves, we are not an antivirus lab, and we make no claim about how any product feels to use. Lab results are given as award or certification status only. Prices are in US dollars and change often, including during holiday promotions, so check each vendor's page before you pay.
->
-> This page has no affiliate links.
 
 ## TL;DR
 
@@ -108,7 +107,7 @@ Prices are for the smallest listed plan unless noted, in US dollars, before tax.
 | Bitdefender | Antivirus for Mac, 1 device, 1 year | $31.24 for the first year; $49.99 shown as the old price | "The price offered is valid for the first year of subscription. After that, your subscription will be billed at the applicable renewal price which may be higher than the initial purchase price" |
 | Intego | Intego ONE Essential, 1 Mac, 1 year | $29.99 introductory price | Renews at $39.99 per year |
 | Intego | Intego ONE Advanced, 1 Mac, 1 year | $48.99 introductory price | Renews at $69.99 per year |
-| Sophos | Sophos Home Premium, up to 10 PC and Mac devices, 1 year | $44.99 shown next to $59.99 | Sophos Home Help gives the yearly price as "$59.99 (MSRP)"; subscriptions auto-renew by default |
+| Sophos | [Sophos Home Premium](https://prf.hn/click/camref:1110l3vRnW#affiliate), up to 10 PC and Mac devices, 1 year | $44.99 shown next to $59.99 | Sophos Home Help gives the yearly price as "$59.99 (MSRP)"; subscriptions auto-renew by default |
 | Malwarebytes | Standard, 3 devices, 1 year | $59.99/yr | The pages we read did not state renewal terms |
 
 Notes on the table:
@@ -137,6 +136,8 @@ Not currently. Sophos Home's latest AV-TEST Mac entry is from December 2017, and
 No. For a home Windows PC, see [is Windows Defender enough for home users](/articles/is-windows-defender-enough-for-home-users/). For business computers and central management, see [best antivirus for small business](/articles/best-antivirus-for-small-business/).
 
 *This article is educational and is not security or purchasing advice.*
+
+*Updated December 24, 2026: we added an affiliate link to Sophos Home. Our assessment of the lab tests is unchanged.*
 
 ## Sources
 
