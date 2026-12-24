@@ -1,39 +1,45 @@
 # ProofSift
 
-Source files for [proofsift.com](https://proofsift.com), a consumer cybersecurity research site. ProofSift publishes research-based guides, comparisons and audit summaries on topics such as password managers, VPNs, antivirus, security keys, data-broker removal and cybersecurity certifications. Articles state how they were built and link to primary sources, and public verification datasets are published alongside them, for example the password-manager audit ledger at [`public/data/password-manager-audit-ledger-2023-2026.csv`](public/data/password-manager-audit-ledger-2023-2026.csv). The research approach is described on the [Methodology](https://proofsift.com/methodology/) page.
+**[proofsift.com](https://proofsift.com/)** — Consumer cybersecurity research built on primary sources, lab test records, security audits, and public verification datasets.
 
-This repository is published so that readers, researchers and vendors can inspect the site's source, check citations and datasets, and report errors.
+Most cybersecurity review sites recycle vendor marketing and hide how their rankings are made. ProofSift takes the opposite approach: every article links to primary sources, states what was verified and what was not, discloses every affiliate relationship up front, and publishes the underlying source files and edit history here so anyone can inspect our work.
 
-## Repository layout
+- **Website:** [proofsift.com](https://proofsift.com/)
+- **How we research:** [Methodology](https://proofsift.com/methodology/)
+- **How we make money:** [Affiliate Disclosure](https://proofsift.com/affiliate-disclosure/)
+- **About ProofSift:** [About](https://proofsift.com/about/)
 
-| Path | Contents |
-| --- | --- |
-| `src/content/articles/` | Article sources (Markdown with frontmatter) |
-| `src/legal/` | About, Methodology, and legal pages (privacy, terms, affiliate disclosure, disclaimers) |
-| `src/pages/`, `src/layouts/`, `src/components/` | Page templates and components |
-| `src/lib/`, `src/plugins/` | Build-time helpers and content guards |
-| `src/site.config.ts` | Site-wide settings (brand, URL, contact email, categories) |
-| `public/` | Static files, including `public/data/` datasets and `public/_headers` (HTTP security headers) |
+## Featured research & public datasets
 
-## Local build
+| Topic | Read on proofsift.com | Public data / source in this repo |
+| --- | --- | --- |
+| Password manager third-party security audits (2023–2026) | [Password Manager Audit Ledger](https://proofsift.com/articles/password-manager-audit-ledger/) | [`public/data/password-manager-audit-ledger-2023-2026.csv`](public/data/password-manager-audit-ledger-2023-2026.csv) |
+| Password manager security incidents | [Password Manager Breach History](https://proofsift.com/articles/password-manager-breach-history/) | [`src/content/articles/password-manager-breach-history.md`](src/content/articles/password-manager-breach-history.md) |
+| Passkeys vs. physical security keys | [Passkeys vs. Hardware Security Keys](https://proofsift.com/articles/passkeys-vs-hardware-security-keys/) | [`src/content/articles/passkeys-vs-hardware-security-keys.md`](src/content/articles/passkeys-vs-hardware-security-keys.md) |
+| VPN corporate ownership & parent companies | [Who Owns Your VPN?](https://proofsift.com/articles/who-owns-your-vpn/) | [`src/content/articles/who-owns-your-vpn.md`](src/content/articles/who-owns-your-vpn.md) |
+| Data-broker removal evidence & studies | [Do Data Broker Removal Services Work?](https://proofsift.com/articles/do-data-broker-removal-services-work/) | [`src/content/articles/do-data-broker-removal-services-work.md`](src/content/articles/do-data-broker-removal-services-work.md) |
+| Mac antivirus lab-test coverage | [Best Antivirus for Mac](https://proofsift.com/articles/best-antivirus-for-mac/) | [`src/content/articles/best-antivirus-for-mac.md`](src/content/articles/best-antivirus-for-mac.md) |
 
-Requirements: Node.js 22.12 or newer and npm.
+Browse all articles in [`src/content/articles/`](src/content/articles/) or read them live at **[proofsift.com](https://proofsift.com/)**.
 
-```sh
-npm ci
-npm run check   # Astro / TypeScript diagnostics
-npm run build   # static output in dist/
-npm run preview # serve dist/ locally
-```
+## Why this repository is public
 
-The build runs content guards and fails if unfinished placeholders, internal markers or other rule violations are found in published pages. `public/_headers` is applied by the hosting platform and is not used by the local preview server.
+We publish the full site source and datasets here for transparency:
 
-## Reporting errors
+- **Verify every claim:** Inspect exact article sources, citations, update notes, and CSV datasets.
+- **Audit our disclosures:** Check how affiliate banners, inline disclosures, and sponsored link attributes are enforced in [`src/plugins/satteri-affiliate.mjs`](src/plugins/satteri-affiliate.mjs) and [`src/legal/affiliate-disclosure.md`](src/legal/affiliate-disclosure.md).
+- **Track changes publicly:** Every correction and update is visible in commit history and dated on the live article.
 
-Found a factual error, outdated pricing or features, or a broken link? Please open a GitHub Issue as described in [CONTRIBUTING.md](CONTRIBUTING.md), including the page URL and a primary source. You can also email [hello@proofsift.com](mailto:hello@proofsift.com).
+## Found an error or outdated detail?
 
-Security issues must **not** be reported in public Issues. See [SECURITY.md](SECURITY.md) for private reporting to [hello@proofsift.com](mailto:hello@proofsift.com).
+Spot an outdated price, a new third-party audit, a broken citation, or a factual mistake?
+
+- **Open a GitHub Issue** following [CONTRIBUTING.md](CONTRIBUTING.md) with the page URL and a primary source. We review reader and vendor submissions publicly and do not accept paid placements or sponsored edits.
+- **Email us:** [hello@proofsift.com](mailto:hello@proofsift.com)
+- **Security reports:** Do **not** open a public Issue for security vulnerabilities. Follow [SECURITY.md](SECURITY.md) to report privately to [hello@proofsift.com](mailto:hello@proofsift.com).
 
 ## License
 
-**All Rights Reserved. Source-available.** The contents of this repository are made available for reading, auditing and reporting issues only. Copying, redistribution, mirroring, and derivative works are not permitted without prior written permission. See [LICENSE](LICENSE) for the full terms.
+**All Rights Reserved — Source-Available for Reading & Auditing Only.**
+
+This repository is made public solely so readers, researchers, and vendors can read, inspect, verify citations, and report issues. Copying, mirroring, redistributing, self-hosting, or creating derivative works from the articles, datasets, or site code is not permitted without prior written permission. See [LICENSE](LICENSE) for full terms.
