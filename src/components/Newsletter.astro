@@ -1,0 +1,22 @@
+---
+import { SITE } from '../site.config';
+const { actionUrl, method, emailFieldName } = SITE.newsletter;
+const enabled = actionUrl.length > 0;
+interface Props { id?: string }
+const { id: uid = 'newsletter' } = Astro.props;
+---
+{enabled && <section class="newsletter" aria-labelledby={`${uid}-h`}>
+  <h2 id={`${uid}-h`}>Security notes, no spam</h2>
+  <p>A short email when we publish something worth your time. Unsubscribe any time.</p>
+  <form action={actionUrl} method={method}>
+    <fieldset>
+      <legend class="visually-hidden">Newsletter signup</legend>
+      <label for={`${uid}-e`}>Email address</label>
+      <div class="row">
+        <input id={`${uid}-e`} type="email" name={emailFieldName} autocomplete="email" required placeholder="you@example.com" />
+        <button type="submit">Subscribe</button>
+      </div>
+    </fieldset>
+  </form>
+</section>
+}

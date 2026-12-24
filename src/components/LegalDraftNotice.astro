@@ -1,0 +1,8 @@
+---
+interface Props { text?: string }
+const { text = 'Draft — pending legal review.' } = Astro.props;
+// Visible notice on legal pages whose frontmatter has legalReviewed: false.
+---
+<p class="placeholder-banner legal-draft-notice" role="note">
+  <strong>{text}</strong> This page is not final and is hidden from search engines until it has been reviewed.
+</p>

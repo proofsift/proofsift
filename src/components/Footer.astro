@@ -1,0 +1,32 @@
+---
+import { SITE } from '../site.config';
+import { readPageStatuses, shippedRoutes } from '../lib/legal-disk';
+import { siteHasAffiliateLinks } from '../lib/affiliate-links';
+const shipped = shippedRoutes(readPageStatuses());
+const legalLinks = [
+  { href: '/affiliate-disclosure/', label: 'Affiliate disclosure' },
+  { href: '/privacy/', label: 'Privacy policy' },
+  { href: '/terms/', label: 'Terms of use' },
+  { href: '/not-financial-advice/', label: 'Markets & investing disclaimer' },
+].filter((l) => shipped.has(l.href));
+// Site-wide note only when the disclosure page ships AND at least one published article really has affiliate links.
+const affiliateDisclosureShipped = shipped.has('/affiliate-disclosure/') && siteHasAffiliateLinks();
+---
+<footer class="site-footer">
+  <div class="wrap">
+    {affiliateDisclosureShipped && (
+      <p class="fine footer-aff-note">
+        <strong>Affiliate disclosure:</strong> some links on this site are affiliate links; we may earn a commission at
+        no extra cost to you. <a href="/affiliate-disclosure/">Details</a>.
+      </p>
+    )}
+    <ul class="navlist">
+      {shipped.has('/about/') && <li><a href="/about/">About</a></li>}
+      {shipped.has('/methodology/') && <li><a href="/methodology/">Methodology</a></li>}
+      <li><a href="/contact/">Contact</a></li>
+      {legalLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+      <li><a href="/rss.xml">RSS</a></li>
+    </ul>
+    <p class="fine">© {new Date().getFullYear()} {SITE.brand}. All rights reserved.</p>
+  </div>
+</footer>

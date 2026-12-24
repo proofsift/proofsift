@@ -1,0 +1,74 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+import MarketsDisclaimer from '../../components/MarketsDisclaimer.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Newsletter from '../../components/Newsletter.astro';
+import TestingBadge from '../../components/TestingBadge.astro';
+import Toc from '../../components/Toc.astro';
+import { getPublishedArticles, articleUrl, articleSlug, formatDate } from '../../lib/articles';
+import { SITE, MARKETS_CATEGORY, categoryUrl } from '../../site.config';
+import { articleLd, breadcrumbLd } from '../../lib/schema';
+import { countAffiliateLinks } from '../../lib/affiliate-links';
+
+export async function getStaticPaths() {
+  const articles = await getPublishedArticles();
+  return articles.map((article) => ({ params: { slug: articleSlug(article) }, props: { article } }));
+}
+
+const { article } = Astro.props;
+const { data } = article;
+const { Content, headings } = await render(article);
+const path = articleUrl(article);
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: data.category, path: categoryUrl(data.category) },
+  { name: data.title, path },
+];
+// Top banner only when the article body really contains affiliate links (detected at build time),
+// not based on the manual `affiliateDisclosure` flag.
+const hasAffiliateLinks = countAffiliateLinks(article.body ?? '') > 0;
+// lastChecked label: "Prices and policies last checked" only for checkedScope: prices; otherwise "Last checked".
+const lastCheckedLabel = data.checkedScope === 'prices' ? 'Prices and policies last checked' : 'Last checked';
+---
+<BaseLayout
+  title={data.seoTitle ?? data.title}
+  description={data.description}
+  path={path}
+  type="article"
+  published={data.date}
+  modified={data.updated}
+  section={data.category}
+  jsonLd={[
+    articleLd({ title: data.title, description: data.description, path, author: data.author, published: data.date, modified: data.updated, section: data.category }),
+    breadcrumbLd(crumbs),
+  ]}
+>
+  <article class="narrow">
+    <Breadcrumbs items={crumbs} />
+    <header>
+      <p class="meta"><a href={categoryUrl(data.category)}>{data.category}</a></p>
+      <h1>{data.title}</h1>
+      <p class="meta">
+        By {SITE.editorialByline} · Published <time datetime={data.date.toISOString()}>{formatDate(data.date)}</time>
+        {data.updated && <> · Updated <time datetime={data.updated.toISOString()}>{formatDate(data.updated)}</time></>}
+      </p>
+      {data.lastChecked && (
+        <span class="last-checked">
+          {lastCheckedLabel}: <time datetime={data.lastChecked.toISOString().slice(0, 10)}>{formatDate(data.lastChecked)}</time>
+        </span>
+      )}
+    </header>
+
+    {hasAffiliateLinks && <AffiliateDisclosure />}
+    <TestingBadge testing={data.testing} lastChecked={data.lastChecked} checkedScope={data.checkedScope} affiliateDisclosure={data.affiliateDisclosure} body={article.body} />
+    {data.category === MARKETS_CATEGORY && <MarketsDisclaimer personalInterest={data.personalInterest} />}
+    <Toc headings={headings} />
+
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+  <div class="narrow"><Newsletter /></div>
+</BaseLayout>

@@ -1,0 +1,16 @@
+---
+interface Props { headings: { depth: number; slug: string; text: string }[] }
+const { headings } = Astro.props;
+const items = headings.filter((h) => h.depth === 2);
+const MIN_H2 = 5;
+---
+{items.length >= MIN_H2 && (
+  <nav class="toc" aria-labelledby="toc-title">
+    <details>
+      <summary id="toc-title">Contents <span class="toc-count">({items.length} sections)</span></summary>
+      <ol>
+        {items.map((h) => <li><a href={'#' + h.slug}>{h.text}</a></li>)}
+      </ol>
+    </details>
+  </nav>
+)}

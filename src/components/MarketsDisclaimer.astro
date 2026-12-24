@@ -1,0 +1,13 @@
+---
+import { MARKETS_DISCLAIMER } from '../site.config';
+interface Props {
+  /** Per-article statement (article frontmatter `personalInterest`). Falls back to the site-wide default,
+   *  which is intentionally empty; when both are empty the personal-interest line is not rendered. */
+  personalInterest?: string;
+}
+const personalInterest = (Astro.props.personalInterest ?? MARKETS_DISCLAIMER.personalInterest).trim();
+---
+<aside class="markets-disclaimer" role="note" aria-label="Markets disclaimer">
+  <p><strong>Not investment advice.</strong> {MARKETS_DISCLAIMER.notAdvice}</p>
+  {personalInterest && <p><strong>Personal interest:</strong> {personalInterest}</p>}
+</aside>

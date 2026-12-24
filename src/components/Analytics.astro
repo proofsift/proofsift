@@ -1,0 +1,9 @@
+---
+// Cloudflare Web Analytics beacon. Renders nothing while SITE.analytics.cfBeaconToken is empty.
+import { SITE } from '../site.config';
+const token = SITE.analytics.cfBeaconToken.trim();
+const beacon = token ? JSON.stringify({ token }) : '';
+---
+{token && (
+  <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={beacon}></script>
+)}

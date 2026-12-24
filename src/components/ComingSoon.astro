@@ -1,0 +1,7 @@
+---
+interface Props { message?: string }
+const { message = "We're researching our first articles. Check back soon." } = Astro.props;
+---
+<div class="coming-soon" role="status">
+  <p><strong>Coming soon.</strong> {message}</p>
+</div>

@@ -1,0 +1,24 @@
+---
+import { SITE, CATEGORIES } from '../site.config';
+import { emptyHubRoutes } from '../lib/empty-hubs';
+const path = Astro.url.pathname;
+// 1.5 (D1): hide categories with no published article from the nav, computed at build time.
+const empty = new Set(emptyHubRoutes());
+const navCategories = CATEGORIES.filter((c) => !empty.has(`/category/${c.slug}/`));
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/">{SITE.brand}</a>
+    <button id="theme-toggle" class="theme-toggle" type="button" hidden aria-pressed="false">
+      Dark mode
+    </button>
+  </div>
+  <nav class="wrap" aria-label="Main">
+    <ul class="navlist">
+      {navCategories.map((c) => (
+        <li><a href={`/category/${c.slug}/`} aria-current={path.startsWith(`/category/${c.slug}/`) ? 'page' : undefined}>{c.name}</a></li>
+      ))}
+      <li><a href="/about/" aria-current={path.startsWith('/about/') ? 'page' : undefined}>About</a></li>
+    </ul>
+  </nav>
+</header>

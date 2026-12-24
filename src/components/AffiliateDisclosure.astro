@@ -1,0 +1,14 @@
+---
+import { readPageStatuses, shippedRoutes } from '../lib/legal-disk';
+const disclosureShipped = shippedRoutes(readPageStatuses()).has('/affiliate-disclosure/');
+// Top-of-article banner. Rendered by the article layout only when the article body contains at least one
+// affiliate link (detected at build time by src/lib/affiliate-links.ts), regardless of the affiliateDisclosure flag.
+// Inline notices above each affiliate link are added at build time by src/plugins/satteri-affiliate.mjs.
+// Wording: approved disclosure text (rule B1).
+---
+<aside class="aff-banner" role="note" aria-label="Affiliate disclosure">
+  <p>
+    <strong>Disclosure:</strong> This article contains affiliate links. If you buy through them, ProofSift may earn a
+    commission at no extra cost to you.{disclosureShipped && <>{' '}<a href="/affiliate-disclosure/">How we make money</a>.</>}
+  </p>
+</aside>

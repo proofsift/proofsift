@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LegalDraftNotice from '../components/LegalDraftNotice.astro';
+import { renderLegalHtml } from '../lib/legal-render';
+import { getLegalPages, legalPath, fillPlaceholders, type LegalPage } from '../lib/legal';
+import { readPageStatuses } from '../lib/legal-disk';
+import { breadcrumbLd } from '../lib/schema';
+
+export async function getStaticPaths() {
+  const statuses = readPageStatuses();
+  const shipped = new Map(statuses.filter((s) => s.shipped).map((s) => [s.id, s]));
+  const pages = (await getLegalPages()).filter((p) => shipped.has(p.id));
+  return pages.map((page) => ({
+    params: { legal: legalPath(page).replace(/^\/|\/$/g, '') },
+    props: { page, noindex: shipped.get(page.id)!.noindex, shippedRoutes: statuses.filter((s) => s.shipped).map((s) => s.route) },
+  }));
+}
+interface Props { page: LegalPage; noindex: boolean; shippedRoutes: string[] }
+const { page, noindex, shippedRoutes } = Astro.props;
+const html = renderLegalHtml(page, new Set(shippedRoutes));
+const crumbs = breadcrumbLd([
+  { name: 'Home', path: '/' },
+  { name: fillPlaceholders(page.data.title), path: legalPath(page) },
+]);
+const isContentDraft = page.data.kind === 'content' && noindex;
+const isLegalDraft = page.data.kind !== 'content' && page.id !== 'privacy-interim' && noindex;
+---
+<BaseLayout title={fillPlaceholders(page.data.title)} description={fillPlaceholders(page.data.description)} path={legalPath(page)} noindex={noindex} jsonLd={[crumbs]}>
+  <div class="narrow prose legal-page">
+    <h1>{fillPlaceholders(page.data.title)}</h1>
+    {(isContentDraft || isLegalDraft) && <LegalDraftNotice text={page.data.draftNotice} />}
+    <Fragment set:html={html} />
+  </div>
+</BaseLayout>

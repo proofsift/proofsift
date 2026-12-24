@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import MarketsDisclaimer from '../../components/MarketsDisclaimer.astro';
+import { getPublishedArticles } from '../../lib/articles';
+import { CATEGORIES, MARKETS_CATEGORY } from '../../site.config';
+import { breadcrumbLd } from '../../lib/schema';
+import { emptyHubRoutes } from '../../lib/empty-hubs';
+
+export function getStaticPaths() {
+  return CATEGORIES.map((category) => ({ params: { slug: category.slug }, props: { category } }));
+}
+const { category } = Astro.props;
+const articles = (await getPublishedArticles()).filter((a) => a.data.category === category.name);
+const path = `/category/${category.slug}/`;
+const crumbs = [{ name: 'Home', path: '/' }, { name: category.name, path }];
+---
+<BaseLayout title={category.name} description={category.description} path={path} jsonLd={[breadcrumbLd(crumbs)]} noindex={emptyHubRoutes().includes(path)}>
+  <div class="wrap">
+    <Breadcrumbs items={crumbs} />
+    <h1>{category.name}</h1>
+    <p>{category.description}</p>
+    {category.name === MARKETS_CATEGORY && <MarketsDisclaimer />}
+    {articles.length === 0
+      ? <div class="coming-soon" role="status"><p>No articles in this section yet.</p></div>
+      : <ul class="grid">{articles.map((a) => <li><ArticleCard article={a} headingLevel="h2" /></li>)}</ul>}
+  </div>
+</BaseLayout>

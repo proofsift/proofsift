@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CATEGORIES } from '../site.config';
+---
+<BaseLayout title="Page not found" description="The page you were looking for does not exist." noindex canonical={false}>
+  <div class="narrow">
+    <h1>Page not found</h1>
+    <p>Sorry, we could not find that page. Try the <a href="/">home page</a> or a topic:</p>
+    <ul class="cat-list">{CATEGORIES.map((c) => <li><a href={`/category/${c.slug}/`}>{c.name}</a></li>)}</ul>
+  </div>
+</BaseLayout>

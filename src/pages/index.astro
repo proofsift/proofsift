@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import ComingSoon from '../components/ComingSoon.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { getPublishedArticles, articleUrl, articleSlug } from '../lib/articles';
+import { SITE, CATEGORIES, categoryUrl } from '../site.config';
+import { emptyHubRoutes } from '../lib/empty-hubs';
+import { organizationLd, websiteLd } from '../lib/schema';
+
+// 1.5 (D1): hide categories with no published article from the topic pills, computed at build time.
+const empty = new Set(emptyHubRoutes());
+const pillCategories = CATEGORIES.filter((c) => !empty.has(`/category/${c.slug}/`));
+// SEO release 2026-12-21: list every published article so each one has a direct homepage link (was capped at 9).
+const latest = await getPublishedArticles();
+// , Item 1: curated entry points. Order is editorial reading order, not a ranking.
+const START_HERE = [
+  { slug: 'password-manager-breach-history', reason: 'A dated record of what LastPass, 1Password, Bitwarden and others disclosed from 2022 to 2026, built from vendor notices, a UK regulator decision and published research.' },
+  { slug: 'password-manager-audit-ledger', reason: 'Which password managers published third-party security audits from 2023 to 2026, who did them, and whether the full report is public.' },
+  { slug: 'do-data-broker-removal-services-work', reason: 'What two published studies found about paid data-removal services, what they cannot show, and the free options to try first.' },
+];
+const bySlug = new Map(latest.map((a) => [articleSlug(a), a]));
+const startHere = START_HERE.flatMap((s) => {
+  const article = bySlug.get(s.slug);
+  return article ? [{ article, reason: s.reason }] : [];
+});
+---
+<BaseLayout title={SITE.brand} description={SITE.description} path="/" jsonLd={[organizationLd(), websiteLd()]}>
+  <div class="wrap">
+    <section class="hero">
+      <h1>{SITE.tagline}</h1>
+      <p>{SITE.description}</p>
+    </section>
+
+    {startHere.length > 0 && (
+      <section class="start-here" aria-labelledby="start">
+        <h2 id="start">Start here</h2>
+        <ol class="start-list">
+          {startHere.map(({ article, reason }) => (
+            <li class="start-item">
+              <p class="meta"><a href={categoryUrl(article.data.category)}>{article.data.category}</a></p>
+              <h3><a href={articleUrl(article)}>{article.data.title}</a></h3>
+              <p class="start-reason">{reason}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+
+    <section aria-labelledby="cats">
+      <h2 id="cats">Browse by topic</h2>
+      <ul class="cat-list">
+        {pillCategories.map((c) => <li><a href={`/category/${c.slug}/`}>{c.name}</a></li>)}
+      </ul>
+    </section>
+
+    <section aria-labelledby="latest">
+      <h2 id="latest">Latest articles</h2>
+      {latest.length === 0
+        ? <ComingSoon message="We're researching our first articles. Sign up below to hear when they go live." />
+        : <ul class="grid">{latest.map((a) => <li><ArticleCard article={a} /></li>)}</ul>}
+    </section>
+
+    <Newsletter />
+  </div>
+</BaseLayout>

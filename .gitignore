@@ -1,0 +1,25 @@
+# build output
+dist/
+.astro/
+# deps
+node_modules/
+# logs
+npm-debug.log*
+# env / secrets
+.env
+.env.*
+!.env.example
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# local tooling
+.wrangler/
+.lighthouseci/
+reports/
+
+# local working material: never built, not part of the public source
+content-drafts/
+legal-drafts/
+research/

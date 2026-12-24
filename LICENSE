@@ -1,0 +1,69 @@
+All Rights Reserved — Source-Available Notice
+
+Copyright (c) 2026 ProofSift (https://proofsift.com). All rights reserved.
+
+This repository is made public so readers, researchers, and vendors can
+inspect the site's source files, audit citations and datasets, and report
+factual errors. Public visibility does not make this repository open source
+and does not grant an open-source license.
+
+1. Permitted Uses
+
+You may:
+- View this repository on GitHub and read its files for personal inspection
+  and verification.
+- Audit the site's sources, citations, methodology notes, and datasets.
+- Submit factual corrections, source links, and feedback through GitHub
+  Issues (or by emailing hello@proofsift.com).
+- Quote short excerpts from articles, or cite individual facts from our
+  public CSV datasets (such as password-manager-audit-ledger-2023-2026.csv),
+  provided you give clear attribution and a link to https://proofsift.com
+  or the relevant page, and subject to Section 2 below.
+
+2. Prohibited Uses
+
+Unless you have prior written permission from ProofSift (contact
+hello@proofsift.com), or except to the extent expressly permitted by
+applicable mandatory law (such as statutory fair use or fair dealing), you
+may not:
+- Copy, reproduce, mirror, rehost, republish, or redistribute any articles,
+  guides, tables, images, site source code, templates, or build scripts,
+  whether for commercial or non-commercial purposes.
+- Bulk copy, mirror, republish, or redistribute our CSV datasets or
+  structured data files, in whole or in substantial part, or use them to
+  populate another database, directory, comparison site, or product.
+- Create derivative works, translations, adaptations, or modified versions
+  of the articles, datasets, or site code.
+- Scrape, harvest, or copy repository contents to republish them or to
+  train commercial software or AI models.
+- Use the ProofSift name, branding, or visual assets to imply endorsement,
+  affiliation, or sponsorship.
+
+3. GitHub Platform Terms
+
+Nothing in this notice restricts the minimum rights required by the GitHub
+Terms of Service for public repositories (such as viewing or using GitHub's
+built-in fork feature on GitHub). Using GitHub's fork feature does not
+grant any copyright license to copy, modify, publish, deploy, or
+redistribute the contents of this repository outside what this notice
+permits.
+
+4. Third-Party Components and Trademarks
+
+Third-party open-source packages or libraries referenced in package
+manifests (such as package.json) remain governed by their own respective
+licenses. Product, vendor, and company names mentioned in this repository
+are trademarks of their respective owners and are used solely for
+identification and description.
+
+5. No Warranty
+
+This repository and all files in it are provided "as is", without warranty
+of any kind, express or implied, including warranties of accuracy,
+completeness, merchantability, fitness for a particular purpose, or
+non-infringement.
+
+6. Permissions and Contact
+
+To request written permission for any use not covered above, email
+hello@proofsift.com.

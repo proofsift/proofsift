@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../site.config';
+import { breadcrumbLd } from '../lib/schema';
+---
+<BaseLayout
+  title="Contact"
+  description={`How to contact ${SITE.brand}: corrections, partnership questions and feedback.`}
+  path="/contact/"
+  jsonLd={[breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact/' }])]}
+>
+  <div class="narrow prose">
+    <h1>Contact</h1>
+    <p>For corrections, feedback or press enquiries, email <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
+    <p>We do not accept payment to change what we write. Please do not send us files or links you do not want opened by a security researcher.</p>
+  </div>
+</BaseLayout>

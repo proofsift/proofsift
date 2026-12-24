@@ -1,0 +1,54 @@
+---
+// Visible method label ("How this was made"), driven by article frontmatter `testing`.
+// Site is research-only (2026-12-10): testing: none | research-based. research-based => "Research-based".
+// Styled as plain metadata (top/bottom rules only; no box, accent bar, seal or icon). Wording: approved strings.
+import { formatDate } from '../lib/articles';
+import { readPageStatuses, shippedRoutes } from '../lib/legal-disk';
+import { countAffiliateLinks } from '../lib/affiliate-links';
+
+interface Props {
+  testing?: 'none' | 'research-based';
+  lastChecked?: Date;
+  checkedScope?: 'prices' | 'facts';
+  affiliateDisclosure?: boolean;
+  body?: string;
+}
+const { testing, lastChecked, checkedScope, affiliateDisclosure, body } = Astro.props;
+const show = testing === 'research-based';
+const methodologyShipped = shippedRoutes(readPageStatuses()).has('/methodology/');
+// Same build-time detector as the top-of-article disclosure banner. Never claim "None" when the body has affiliate links,
+// even if the manual frontmatter flag says false.
+const hasAffiliateLinks = countAffiliateLinks(body ?? '') > 0;
+// "Affiliate links: None on this page" only when the page really has no affiliate links.
+// When the page has affiliate links, show the B2 wording.
+const showNoAffiliate = (affiliateDisclosure === false || !hasAffiliateLinks) && !hasAffiliateLinks;
+// Same label logic as the article header line, so the two date lines always agree.
+const dateLabel = checkedScope === 'prices' ? 'Prices and policies last checked' : 'Last checked';
+---
+{show && (
+  <aside class={`testing-badge testing-${testing}`} aria-labelledby="method-note-title">
+    <p class="testing-title" id="method-note-title">How this was made</p>
+    <p class="method-text">Research-based. We read public documentation, company disclosures and, where they exist, third-party lab and audit reports. We did not test these products ourselves.</p>
+    <dl class="method-list">
+      {lastChecked && (
+        <div class="method-row">
+          <dt>{dateLabel}:</dt>
+          <dd><time datetime={lastChecked.toISOString().slice(0, 10)}>{formatDate(lastChecked)}</time></dd>
+        </div>
+      )}
+      {hasAffiliateLinks && (
+        <div class="method-row">
+          <dt>Affiliate links:</dt>
+          <dd>Yes. We may earn a commission if you buy through some links on this page, at no extra cost to you.</dd>
+        </div>
+      )}
+      {showNoAffiliate && (
+        <div class="method-row">
+          <dt>Affiliate links:</dt>
+          <dd>None on this page</dd>
+        </div>
+      )}
+    </dl>
+    {methodologyShipped && <p class="method-link"><a href="/methodology/">How we research</a></p>}
+  </aside>
+)}
