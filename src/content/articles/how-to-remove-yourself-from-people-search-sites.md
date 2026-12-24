@@ -215,7 +215,7 @@ A practical routine: keep your log from the start, and check each site again a f
 
 ## When the manual route stops being worth it
 
-The FTC notes that opting out one by one "could be a time-consuming process." The manual route costs time, not money: each site has its own form, each listing may need its own request, and re-checks repeat the work. If you decide that paying someone to do it is worth it, [our page on whether data broker removal services work](/articles/do-data-broker-removal-services-work/) examines what two published studies found about paid removal services, with each study's limits, and does not recommend a single service.
+The FTC notes that opting out one by one "could be a time-consuming process." The manual route costs time, not money: each site has its own form, each listing may need its own request, and re-checks repeat the work. If you decide that paying someone to do it is worth it, [our page on whether data broker removal services work](/articles/do-data-broker-removal-services-work/) examines what two published studies found about paid removal services, with each study's limits, and does not recommend a single service. For a direct look at two paid services' pricing, coverage, study results and cancellation terms, see [our DeleteMe vs Optery comparison](/articles/deleteme-vs-optery/).
 
 ## FAQ
 
