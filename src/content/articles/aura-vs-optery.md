@@ -66,9 +66,9 @@ So the comparison depends on what you want. If your main goal is removing broker
 
 All details were read on the companies' official pages on **December 24, 2026**. Broker and site counts are each company's own claims, and the two companies do not count the same way.
 
-Aura links on this page are not affiliate links; we have no affiliate relationship with Aura.
+*Disclosure: The Optery link in this table is an affiliate link; Aura is not.*
 
-| | [Aura](https://www.aura.com/pricing) (not an affiliate link) | [Optery](https://get.optery.com/l8twl21nbfiq#affiliate) |
+| | [Aura](https://www.aura.com/pricing) | [Optery](https://get.optery.com/l8twl21nbfiq#affiliate) |
 |---|---|---|
 | Type of product | Identity theft protection bundle that includes data removal | Dedicated data removal service |
 | Entry price for one person | Individual: $12 a month billed annually, or $15 billed monthly | Core: $3.25 a month ($39 billed yearly), or $3.99 a month |

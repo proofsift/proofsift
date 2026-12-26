@@ -131,9 +131,9 @@ On December 21, 2026, Optery's pricing page showed a banner for a "2026 Winter S
 
 ## Renewal, cancellation and refunds
 
-DeleteMe links on this page are not affiliate links; we have no affiliate relationship with DeleteMe.
+*Disclosure: The Optery link in this table is an affiliate link; DeleteMe is not.*
 
-| | [DeleteMe](https://joindeleteme.com/pricing/) (not an affiliate link) | [Optery](https://get.optery.com/l8twl21nbfiq#affiliate) |
+| | [DeleteMe](https://joindeleteme.com/pricing/) | [Optery](https://get.optery.com/l8twl21nbfiq#affiliate) |
 |---|---|---|
 | Auto-renewal | "you're registering for a recurring subscription and will be automatically billed at the end of the subscription billing cycle" ([DeleteMe Terms of Service](https://joindeleteme.com/permission-slip/terms-of-service/)). Plan cards: "Automatically renews unless canceled." | Subscriptions "will be ... automatically extended for successive renewal periods of the same duration as the subscription term originally selected, at the then-current non-promotional rate" ([Optery Terms of Service](https://www.optery.com/terms-of-service/), last updated December 17, 2026) |
 | How to cancel | "You have the right to cancel your DeleteMe subscription at any time, for any reason," by email or phone | "Cancel Plan" on the Account page. "You can cancel your paid plan at any time, and all future billing will stop" ([Optery Help Desk](https://help.optery.com/en/article/how-do-i-cancel-my-plan-4b8mmz/)) |

@@ -1,0 +1,337 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE, absoluteUrl } from '../../site.config';
+import { breadcrumbLd, type JsonLd } from '../../lib/schema';
+
+const path = '/tools/security-checklist/';
+const title = 'Personal Security & Privacy Checklist';
+const description =
+  'A free, interactive 12-point personal security and privacy checklist. Tick what you already do and get a score plus prioritized next steps. Runs entirely in your browser.';
+
+type Impact = 'high' | 'medium';
+interface Check {
+  id: string;
+  label: string;
+  impact: Impact;
+  why: string;
+  action: string;
+  guides: { href: string; text: string }[];
+}
+interface Category {
+  id: string;
+  name: string;
+  checks: Check[];
+}
+
+const categories: Category[] = [
+  {
+    id: 'accounts',
+    name: 'Accounts, Passwords & Passkeys',
+    checks: [
+      {
+        id: 'password-manager',
+        label: 'I use a dedicated password manager and a unique password for every account',
+        impact: 'high',
+        why: 'Reused passwords let one leaked site unlock your other accounts. A password manager makes a long, unique password for each login practical.',
+        action: 'Set up a password manager and replace reused passwords, starting with email and banking.',
+        guides: [
+          { href: '/articles/free-vs-paid-password-managers/', text: 'Free vs paid password managers' },
+          { href: '/articles/password-manager-breach-history/', text: 'Password manager breach history' },
+        ],
+      },
+      {
+        id: 'passkeys-mfa',
+        label: 'My primary email, banking and password vault use passkeys or phishing-resistant multi-factor authentication',
+        impact: 'high',
+        why: 'A stolen password alone should not be enough to sign in. Passkeys and hardware security keys resist phishing pages that capture one-time codes.',
+        action: 'Turn on passkeys or a hardware security key for your main email, bank and password vault.',
+        guides: [{ href: '/articles/passkeys-vs-hardware-security-keys/', text: 'Passkeys vs hardware security keys' }],
+      },
+      {
+        id: 'emergency-access',
+        label: 'I have emergency access or a tested offline recovery kit for my critical accounts',
+        impact: 'medium',
+        why: 'If you lose your device or your memory fails you, recovery codes and a trusted emergency contact decide whether you can get back in.',
+        action: 'Store recovery codes offline and set up emergency access or a recovery plan, then test it once.',
+        guides: [{ href: '/articles/password-manager-with-emergency-access/', text: 'Password managers with emergency access' }],
+      },
+    ],
+  },
+  {
+    id: 'data-brokers',
+    name: 'Data Brokers & Privacy',
+    checks: [
+      {
+        id: 'opt-out',
+        label: 'I have checked major people-search and data-broker sites and opted out where I appeared',
+        impact: 'high',
+        why: 'People-search listings expose your address, phone number and relatives, which makes phishing, scams and harassment easier.',
+        action: 'Search for yourself on the major people-search sites and submit their free opt-out forms.',
+        guides: [
+          { href: '/articles/how-to-remove-yourself-from-people-search-sites/', text: 'How to remove yourself from people-search sites' },
+          { href: '/articles/do-data-broker-removal-services-work/', text: 'Do data-broker removal services work?' },
+        ],
+      },
+      {
+        id: 'monitoring',
+        label: 'If my personal records keep reappearing, I have decided whether automated removal monitoring is worth it for me',
+        impact: 'medium',
+        why: 'Listings often come back after manual opt-outs. Paid monitoring can help some people, but it is not needed by everyone.',
+        action: 'Re-check the sites after a few months; if listings keep returning, compare automated removal services before paying.',
+        guides: [
+          { href: '/articles/deleteme-vs-optery/', text: 'DeleteMe vs Optery' },
+          { href: '/articles/aura-vs-optery/', text: 'Aura vs Optery' },
+        ],
+      },
+      {
+        id: 'credit-freeze',
+        label: 'My credit reports are frozen at the major bureaus and my mobile carrier has SIM-swap / port-out protection enabled',
+        impact: 'high',
+        why: 'A credit freeze blocks most new accounts opened in your name, and a carrier port-out lock makes it harder to hijack your phone number to intercept login codes.',
+        action: 'Freeze your credit at each major bureau and ask your mobile carrier to add a port-out or SIM-swap lock.',
+        guides: [{ href: '/articles/credit-freeze-vs-identity-theft-protection/', text: 'Credit freeze vs identity theft protection' }],
+      },
+    ],
+  },
+  {
+    id: 'devices',
+    name: 'Device & Network Security',
+    checks: [
+      {
+        id: 'updates',
+        label: 'Automatic operating system and browser security updates are on for all my devices, with endpoint protection where appropriate',
+        impact: 'high',
+        why: 'Most attacks on everyday users exploit known flaws that updates already fix. Automatic updates close those gaps without relying on memory.',
+        action: 'Turn on automatic OS and browser updates on every phone, tablet and computer, and check built-in or added endpoint protection.',
+        guides: [
+          { href: '/articles/best-antivirus-for-mac/', text: 'Best antivirus for Mac' },
+          { href: '/articles/is-windows-defender-enough-for-home-users/', text: 'Is Windows Defender enough for home users?' },
+        ],
+      },
+      {
+        id: 'disk-encryption',
+        label: 'Full-disk encryption (such as FileVault or BitLocker) and a strong device lock are enabled',
+        impact: 'high',
+        why: 'If a laptop or phone is lost or stolen, encryption plus a strong PIN or password keeps the files on it unreadable.',
+        action: 'Enable full-disk encryption and a strong PIN, password or biometric lock on each device, and keep the recovery key somewhere safe.',
+        guides: [],
+      },
+      {
+        id: 'vpn',
+        label: 'Before trusting a VPN with my traffic, I checked who owns it and whether it fits my threat model',
+        impact: 'medium',
+        why: 'A VPN moves trust from your network provider to the VPN company. Ownership, jurisdiction and published audits matter more than marketing claims.',
+        action: 'Decide what you need a VPN for, then check the provider\'s ownership and audit history before subscribing.',
+        guides: [
+          { href: '/articles/who-owns-your-vpn/', text: 'Who owns your VPN?' },
+          { href: '/articles/vpn-audit-claims-vs-reality/', text: 'VPN audit claims vs reality' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'cloud-email',
+    name: 'Cloud & Email Encryption',
+    checks: [
+      {
+        id: 'private-email',
+        label: 'I use a privacy-focused email provider or email aliases for sensitive accounts',
+        impact: 'medium',
+        why: 'Your email inbox can reset most of your other accounts. Aliases also limit how far one leaked address spreads across services.',
+        action: 'Consider a privacy-focused email provider for sensitive accounts, or use aliases so each service gets a different address.',
+        guides: [{ href: '/articles/best-private-email-providers/', text: 'Best private email providers' }],
+      },
+      {
+        id: 'encrypted-cloud',
+        label: 'My sensitive cloud files are stored with client-side (zero-knowledge) encryption',
+        impact: 'medium',
+        why: 'With client-side encryption, files are encrypted on your device before upload, so the storage provider cannot read their contents.',
+        action: 'Move sensitive documents such as IDs, tax and medical files into client-side encrypted storage.',
+        guides: [{ href: '/articles/best-encrypted-cloud-storage/', text: 'Best encrypted cloud storage' }],
+      },
+      {
+        id: 'offline-backup',
+        label: 'I keep an encrypted offline backup of critical documents and recovery codes',
+        impact: 'medium',
+        why: 'Ransomware, account lockouts and failed drives can cut you off from cloud copies. An encrypted offline backup keeps a way back.',
+        action: 'Make an encrypted backup of critical documents and recovery codes on an external drive kept offline.',
+        guides: [],
+      },
+    ],
+  },
+];
+
+const total = categories.reduce((n, c) => n + c.checks.length, 0);
+
+const appLd: JsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  '@id': absoluteUrl(path) + '#app',
+  name: title,
+  url: absoluteUrl(path),
+  description,
+  applicationCategory: 'SecurityApplication',
+  operatingSystem: 'Any',
+  browserRequirements: 'Requires JavaScript for scoring; the checklist items and guide links are readable without it.',
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  inLanguage: SITE.language,
+  publisher: { '@type': 'Organization', '@id': absoluteUrl('/#organization'), name: SITE.brand, url: absoluteUrl('/') },
+};
+---
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  jsonLd={[
+    appLd,
+    breadcrumbLd([
+      { name: 'Home', path: '/' },
+      { name: title, path },
+    ]),
+  ]}
+>
+  <div class="wrap sc" data-checklist data-total={total}>
+    <header class="sc-head">
+      <p class="sc-kicker">Free tool by ProofSift Research</p>
+      <h1>{title}</h1>
+      <p class="sc-lede">Tick each step you already take. Your score and a prioritized list of next steps update instantly, with links to the ProofSift guides that explain each step.</p>
+      <p class="sc-privacy"><strong>Private by design:</strong> this checklist runs 100% in your browser. No account, no cookies, no tracking of your answers, and nothing you tick leaves your device.</p>
+    </header>
+
+    <section class="sc-summary" aria-labelledby="sc-summary-title">
+      <h2 id="sc-summary-title" class="visually-hidden">Your progress</h2>
+      <div class="sc-score-row">
+        <p class="sc-score"><span data-done>0</span> of {total} completed</p>
+        <p class="sc-pct"><span data-pct>0</span>%</p>
+      </div>
+      <div class="sc-bar" role="progressbar" aria-label="Checklist progress" aria-valuemin="0" aria-valuemax={total} aria-valuenow="0" aria-valuetext={`0 of ${total} completed`} data-bar>
+        <div class="sc-bar-fill" data-bar-fill></div>
+      </div>
+      <p class="sc-tier">Status: <strong data-tier>Getting started</strong></p>
+      <div class="sc-actions">
+        <button type="button" class="sc-btn sc-btn-primary" data-copy>Copy summary</button>
+        <button type="button" class="sc-btn" data-reset>Reset</button>
+        <span class="sc-status" role="status" aria-live="polite" data-status></span>
+      </div>
+      <noscript><p class="sc-noscript">JavaScript is off, so the live score, next steps, Reset and Copy summary are unavailable. You can still read every check and open the linked guides below.</p></noscript>
+    </section>
+
+    <div class="sc-layout">
+      <form class="sc-form" data-form aria-label="Security and privacy checks">
+        {categories.map((cat, ci) => (
+          <fieldset class="sc-fieldset" id={`cat-${cat.id}`}>
+            <legend class="sc-legend"><span class="sc-cat-num" aria-hidden="true">{ci + 1}</span> {cat.name}</legend>
+            <ul class="sc-list">
+              {cat.checks.map((c) => (
+                <li class="sc-item" data-item data-id={c.id} data-impact={c.impact} data-action={c.action} data-category={cat.name}>
+                  <label class="sc-label" for={`chk-${c.id}`}>
+                    <input class="sc-input" type="checkbox" id={`chk-${c.id}`} data-check />
+                    <span class="sc-label-text">{c.label}</span>
+                    <span class={`sc-tag sc-tag-${c.impact}`}>{c.impact === 'high' ? 'High impact' : 'Medium impact'}</span>
+                  </label>
+                  <p class="sc-why">{c.why}</p>
+                  {c.guides.length > 0 && (
+                    <p class="sc-guides">
+                      <span class="sc-guides-label">{c.guides.length > 1 ? 'Guides:' : 'Guide:'}</span>{' '}
+                      {c.guides.map((g, gi) => (
+                        <>{gi > 0 && <span aria-hidden="true"> · </span>}<a href={g.href} data-guide>{g.text}</a></>
+                      ))}
+                    </p>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </fieldset>
+        ))}
+      </form>
+
+      <aside class="sc-next" aria-labelledby="sc-next-title">
+        <h2 id="sc-next-title">Prioritized next steps</h2>
+        <p class="sc-next-intro">Unchecked steps, highest impact first.</p>
+        <div aria-live="polite" data-next>
+          <ol class="sc-next-list" data-next-list></ol>
+          <p class="sc-done" data-complete hidden>All {total} steps are checked. Keep going: review recovery codes and data-broker listings every few months, since settings and listings change.</p>
+        </div>
+        <noscript><p>Turn on JavaScript to see your personalized next steps. Meanwhile, start with the items tagged “High impact”.</p></noscript>
+      </aside>
+    </div>
+
+    <p class="fine sc-foot">This checklist is a general self-assessment, not a security audit or professional advice. Guide links point to ProofSift articles; some of those articles contain affiliate links, which are disclosed on the article itself.</p>
+  </div>
+</BaseLayout>
+
+<script is:inline defer src="/security-checklist.js"></script>
+
+<style>
+  .sc { max-width: 70rem; }
+  .sc-head { max-width: var(--measure); }
+  .sc-kicker { margin: 0 0 0.25rem; font-size: 0.9rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  .sc-lede { font-size: 1.15rem; color: var(--muted); margin-top: 0; }
+  .sc-privacy { background: var(--note-bg); border-left: 4px solid var(--note-border); border-radius: 0.4rem; padding: 0.75rem 1rem; }
+
+  .sc-summary { border: 1px solid var(--border); border-radius: 0.6rem; background: var(--surface); padding: 1rem 1.25rem; margin-block: 1.5rem; }
+  .sc-score-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+  .sc-score { font-size: 1.35rem; font-weight: 700; margin: 0; }
+  .sc-pct { font-size: 1.35rem; font-weight: 700; margin: 0; color: var(--muted); }
+  .sc-bar { height: 0.85rem; border-radius: 999px; background: var(--bg); border: 1px solid var(--border-strong); overflow: hidden; margin-block: 0.6rem; }
+  .sc-bar-fill { height: 100%; width: 0; background: var(--accent); transition: width 0.25s ease; }
+  .sc-tier { margin: 0.25rem 0 0.75rem; }
+  .sc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+  .sc-btn { font: inherit; font-weight: 600; min-height: 44px; padding: 0.5rem 1.1rem; border-radius: 0.4rem; border: 1px solid var(--border-strong); background: var(--bg); color: var(--text); cursor: pointer; }
+  .sc-btn:hover { border-color: var(--link); color: var(--link-hover); }
+  .sc-btn-primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+  .sc-btn-primary:hover { color: var(--on-accent); filter: brightness(0.95); }
+  .sc-status { font-size: 0.95rem; color: var(--muted); }
+  .sc-noscript { margin-bottom: 0; }
+
+  .sc-layout { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 60rem) {
+    .sc-layout { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; }
+    .sc-next { position: sticky; top: 1rem; }
+  }
+
+  .sc-form { margin: 0; min-width: 0; }
+  .sc-fieldset { border: 1px solid var(--border); border-radius: 0.6rem; padding: 0.5rem 1rem 0.75rem; margin: 0 0 1.25rem; min-width: 0; }
+  .sc-legend { font-size: 1.2rem; font-weight: 700; padding-inline: 0.35rem; }
+  .sc-cat-num { display: inline-block; min-width: 1.6rem; height: 1.6rem; line-height: 1.6rem; text-align: center; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 0.95rem; margin-right: 0.25rem; }
+  .sc-list { list-style: none; margin: 0; padding: 0; }
+  .sc-item { padding-block: 0.5rem; border-top: 1px solid var(--border); }
+  .sc-item:first-child { border-top: 0; }
+  .sc-label { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.35rem 0.75rem; align-items: start; min-height: 44px; padding-block: 0.4rem; cursor: pointer; }
+  .sc-input { width: 1.4rem; height: 1.4rem; margin: 0.2rem 0 0; accent-color: var(--accent); cursor: pointer; }
+  .sc-label-text { font-weight: 600; overflow-wrap: anywhere; }
+  .sc-item.is-done .sc-label-text { color: var(--muted); }
+  .sc-tag { grid-column: 2; justify-self: start; font-size: 0.8rem; font-weight: 600; border-radius: 999px; padding: 0.05rem 0.6rem; border: 1px solid var(--border-strong); color: var(--text); background: var(--bg); }
+  .sc-tag-high { border-color: var(--warn-border); background: var(--warn-bg); }
+  .sc-tag-medium { border-color: var(--border-strong); background: var(--surface); }
+  .sc-why { margin: 0.15rem 0 0.35rem; padding-left: calc(1.4rem + 0.75rem); color: var(--muted); }
+  .sc-guides { margin: 0 0 0.25rem; padding-left: calc(1.4rem + 0.75rem); font-size: 0.95rem; overflow-wrap: anywhere; }
+  .sc-guides-label { color: var(--muted); }
+
+  .sc-next { border: 1px solid var(--border); border-radius: 0.6rem; padding: 0.25rem 1.1rem 1rem; background: var(--surface); min-width: 0; }
+  .sc-next h2 { margin-top: 0.75rem; font-size: 1.3rem; }
+  .sc-next-intro { color: var(--muted); margin-top: 0; font-size: 0.95rem; }
+  .sc-next-list { margin: 0; padding-left: 1.4rem; }
+  .sc-done { margin: 0; }
+
+  .sc-foot { margin-top: 1.5rem; max-width: var(--measure); }
+
+  @media (max-width: 30rem) {
+    .sc-why, .sc-guides { padding-left: 0; }
+    .sc-fieldset { padding-inline: 0.75rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sc-bar-fill { transition: none; }
+  }
+</style>
+
+<style is:global>
+  /* Elements created by the page script do not carry Astro's scope attribute, so next-step item styles live here,
+     namespaced under .sc- to avoid touching any other page. Uses only existing global tokens. */
+  .sc .sc-next-item { margin-bottom: 0.9rem; }
+  .sc .sc-next-item .sc-tag { display: inline-block; margin-bottom: 0.2rem; }
+  .sc .sc-next-action { display: block; font-weight: 600; }
+  .sc .sc-next-item .sc-guides { display: block; padding-left: 0; margin-top: 0.15rem; }
+  .sc .sc-copy-helper, .sc-copy-helper { position: fixed; left: -9999px; top: 0; opacity: 0; }
+</style>

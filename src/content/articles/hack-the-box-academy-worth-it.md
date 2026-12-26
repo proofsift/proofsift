@@ -1,7 +1,7 @@
 ---
 title: "Is Hack The Box Academy Worth It? Academy vs VIP+ and What a CPTS Route Costs (Dec 2026)"
 seoTitle: "Is Hack The Box Academy Worth It? Labs, VIP+ & Cost"
-description: "Is Hack The Box free or paid? Compare HTB Academy vs Labs (VIP+ and PRO), student pricing, cubes vs subscriptions, and what the CPTS route costs."
+description: "Start free with free beginner modules & 200 cubes. Compare HTB Academy vs VIP+ and PRO, monthly vs annual plans, and estimated CPTS route costs (Dec 2026)."
 slug: hack-the-box-academy-worth-it
 date: 2026-12-10
 author: "ProofSift Research"
@@ -93,6 +93,9 @@ Other routes exist that we have not priced in this article: OffSec's courses and
 As of December 10, 2026, HTB lists a temporary promotion on its [Academy news page](https://academy.hackthebox.com/news/get-10-off-htb-academy-silver-and-gold-annual-subscriptions) (dated December 2, 2026): promo code ACAD10OFF2026 gives 10% off Silver Annual or Gold Annual, ending December 31, 2026 at 20:00 UTC. HTB adds that the offer "may be available for a longer period to specific users." We did not test the code at checkout. The break-even figures above use list prices. With the 10% code, Silver Annual would cost $495, and by our arithmetic the break-even against Silver Monthly would drop to about 9.5 months, or about 6 months if you would also take CJCA.
 
 ## FAQ
+
+**Is Hack The Box Academy worth it for beginners?**
+Test it free before paying. Every account gets all Tier 0 modules and 200 cubes at no cost, which lets you try the browser-based Pwnbox and Fundamental modules without a card. If you have never used a Linux terminal, start with those free modules before buying a monthly or annual plan.
 
 **Is Hack The Box Academy free?**
 Partly. All Tier 0 modules are free, and new accounts get 200 cubes. That is $40 of cubes at today's pack price, enough for four Tier I modules at 50 cubes each. Everything else needs cubes or a plan.

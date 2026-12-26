@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
  *      "no affiliate links or programs today", "no affiliate relationships today", "None at the moment");
  *  (d) No Markets & Geopolitics page (/category/markets-geopolitics/ or article in that section) may contain
  *      rel="...sponsored..." or "#affiliate";
- *  (e) No third-party scripts (only /theme.js and Cloudflare Web Analytics beacon) and no <iframe> tags.
+ *  (e) No third-party scripts (only /theme.js, /security-checklist.js and Cloudflare Web Analytics beacon) and no <iframe> tags.
  */
 
 const SPONSORED_RE = /<a\b[^>]*\brel\s*=\s*"[^"]*\bsponsored\b[^"]*"[^>]*>/i;
@@ -32,6 +32,7 @@ const STALE_AFFILIATE_PAGE_PATTERNS: Array<{ label: string; re: RegExp }> = [
 
 const ALLOWED_SCRIPT_SRCS = new Set([
   '/theme.js',
+  '/security-checklist.js', // first-party client-side checklist logic for /tools/security-checklist/ (static file, served from 'self')
   'https://static.cloudflareinsights.com/beacon.min.js',
 ]);
 

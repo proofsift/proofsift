@@ -1,7 +1,7 @@
 ---
 title: "Best Password Manager for Small Business? A Decision Guide by Team Size (Prices Checked December 2026)"
-seoTitle: "Best Password Manager for Small Business? A Guide by Team Size"
-description: "How to pick a business password manager for 3, 10 or 30 people: checked prices, admin recovery, offboarding rules and audit records from vendor docs."
+seoTitle: "Business Password Manager Guide: Costs & Team Plans"
+description: "Compare business password managers for 3, 10 or 30 staff: checked prices for Bitwarden, 1Password & Proton Pass, offboarding rules and audit logs."
 slug: best-password-manager-for-small-business
 date: 2026-12-10
 author: "ProofSift Research"
@@ -138,6 +138,9 @@ We do not rank products here because we have not tested them. Based on documenta
 - **You run Microsoft 365 or Google Workspace and want SSO and automatic user removal:** compare Bitwarden Enterprise, 1Password Business, Proton Pass Professional and NordPass's higher tiers.
 
 ## FAQ
+
+**How much does a business password manager cost?**
+From the list prices checked on December 10, 2026 (billed annually), a 3-person team pays $71.64 a year (Proton Pass Essentials) up to $299.40 a year (1Password Starter Pack, 10-seat minimum), with Bitwarden Teams at $144 a year. A 10-person team pays $238.80 a year (Proton Pass Essentials) up to $1,078.80 a year (1Password Business), with Bitwarden Teams at $480 a year. Prices change often, so check each vendor's pricing page before you buy.
 
 **Is the browser's built-in password manager enough for a small business?**
 For one person, it can be better than reuse. For a team, the gaps are in sharing and offboarding. CISA notes that some password managers are free and built into browsers ([CISA](https://www.cisa.gov/secure-our-world/use-strong-passwords)), but shared vaults, admin recovery and logs are what the business plans above add.

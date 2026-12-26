@@ -75,6 +75,8 @@ Because there is no server, there is no request-and-wait process. Someone can op
 
 All prices below are in USD, read on December 24, 2026. "Regular" means the price listed without a first-year discount.
 
+*Disclosure: The RoboForm link in this table is an affiliate link; other providers listed are not.*
+
 | Password manager | Plan needed to set up emergency access | Regular price (annual billing) | Contacts | Wait time options | What the contact gets | Contact needs an account? |
 |---|---|---|---|---|---|---|
 | Bitwarden | Premium, including members of Families (and Teams, Enterprise) | Premium $19.80 a year; Families $47.88 a year | "There is no limit to the number of trusted emergency contacts a premium user can have" | Minimum one day; no maximum stated on the pages read | View (read access) or Takeover (new master password) | Yes, free or premium, on the same Bitwarden server |

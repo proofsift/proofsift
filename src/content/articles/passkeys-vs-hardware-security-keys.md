@@ -1,7 +1,7 @@
 ---
 title: "Passkeys vs Hardware Security Keys: How They Work and Which to Use"
 seoTitle: "Passkeys vs Hardware Security Keys: Synced vs Physical"
-description: "Synced passkeys vs device-bound hardware security keys: compare FIDO2 phishing resistance, cloud sync, recovery risk and when physical keys win."
+description: "Passkeys are credentials; hardware security keys store them. Compare synced passkeys vs YubiKey-style device-bound keys on phishing, recovery & cost."
 slug: passkeys-vs-hardware-security-keys
 date: 2026-12-10
 author: "ProofSift Research"
@@ -127,6 +127,9 @@ These are our reading of the sources, not test results.
 - **They coexist on one account.** Google, for example, lets you keep passkeys and security keys together and says adding a passkey doesn't change other authentication or recovery factors.
 
 ## FAQ
+
+**Are hardware security keys safer than synced passkeys?**
+Both use the same phishing-resistant FIDO2/WebAuthn standard. A device-bound passkey on a hardware security key cannot normally be copied off the key or exposed if your Apple, Google, or password-manager cloud account is compromised, which makes physical keys stronger against cloud-account takeover—at the cost of buying and managing at least two physical keys.
 
 **Is a passkey the same thing as a hardware security key?**
 No. A passkey is a credential. It can live on a phone, a computer, in a password manager, or on a hardware key. A hardware key is a device that can store passkeys and other credentials.

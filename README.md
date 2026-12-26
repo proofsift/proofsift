@@ -20,7 +20,9 @@ Most cybersecurity review sites recycle vendor marketing and hide how their rank
 | Data-broker removal evidence & studies | [Do Data Broker Removal Services Work?](https://proofsift.com/articles/do-data-broker-removal-services-work/) | [`src/content/articles/do-data-broker-removal-services-work.md`](src/content/articles/do-data-broker-removal-services-work.md) |
 | Mac antivirus lab-test coverage | [Best Antivirus for Mac](https://proofsift.com/articles/best-antivirus-for-mac/) | [`src/content/articles/best-antivirus-for-mac.md`](src/content/articles/best-antivirus-for-mac.md) |
 
-Browse all articles in [`src/content/articles/`](src/content/articles/) or read them live at **[proofsift.com](https://proofsift.com/)**.
+Browse all 29 published research articles in [`src/content/articles/`](src/content/articles/) or read them live at **[proofsift.com](https://proofsift.com/)**.
+
+We also publish a free, standalone [Personal Security & Privacy Checklist](https://proofsift.com/tools/security-checklist/). It runs entirely in the browser: you tick the checks you already do and get a score plus prioritized next steps that link to the matching guides. Its page source is [`src/pages/tools/security-checklist.astro`](src/pages/tools/security-checklist.astro), and its client-side script is [`public/security-checklist.js`](public/security-checklist.js).
 
 More machine-readable comparison tables (password manager incidents, VPN ownership, VPN audit scope, people-search opt-outs and Mac antivirus lab awards) are collected in [`datasets/`](datasets/), each as CSV and JSON with source links and the date each article was last checked.
 

@@ -39,6 +39,8 @@ Consumer Reports' Yael Grauer says that in the US "no comprehensive federal legi
 
 **Results, at four months** (CR's own table; annual prices were as of July 2024):
 
+*Disclosure: The Optery link in this table is an affiliate link; other services listed are not.*
+
 | Service | Annual price (CR's figures, as of July 2024) | Profiles removed, 4 months |
 |---|---|---|
 | [Optery (Ultimate tier)](https://get.optery.com/l8twl21nbfiq#affiliate) | $249 | 68% |

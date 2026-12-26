@@ -100,6 +100,8 @@ We include both because readers ask about them, and we say plainly that we found
 
 Prices are for the smallest listed plan unless noted, in US dollars, before tax.
 
+*Disclosure: The Sophos link in this table is an affiliate link; other providers listed are not.*
+
 | Product | Plan and devices | Price shown on December 21, 2026 | Renewal terms as stated by the vendor |
 |---|---|---|---|
 | ESET | ESET HOME Security Essential, 1 device, 1 year | $49.99 (no discount shown) | Auto-renew is continuous unless turned off; the pages we read did not state a separate renewal price |

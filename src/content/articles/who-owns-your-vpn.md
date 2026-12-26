@@ -107,6 +107,9 @@ It means Kape no longer files the same public announcements as a listed company.
 **Is a VPN owned by a non-profit or its founders more trustworthy?**
 Not automatically. It is one risk lowered, not a guarantee. Read the audits.
 
+**Who owns Citadel VPN?**
+More than one VPN uses the Citadel name. The **Citadel VPN & WiFi Security** app (called "Citadel AI VPN & WiFi Security" on its website) is built by **Gry Hat Cybersecurity LLC**, according to the [Citadel AI VPN & WiFi Security privacy policy](https://www.citadelcyber.ai/privacy) (updated October 5, 2026, read December 26, 2026) and its [Apple App Store listing](https://apps.apple.com/us/app/citadel-vpn-wifi-security/id6762165977), where the seller is listed as GRY HAT CYBERSECURITY LLC. The app's [terms](https://www.citadelcyber.ai/terms) (updated November 4, 2026, read December 26, 2026) give the company's registered address in Mission Viejo, California, and say the terms are governed by California law. Its privacy policy states the app uses WireGuard with ChaCha20-Poly1305 and logs no browsing history, DNS queries, or real IP addresses inside the app, while noting that its separate marketing website (`citadelcyber.ai`) uses third-party analytics and ad pixels. A separate service, [CitadelVPN](https://citadelvpn.io/about/), says it is registered in Panama. We did not test either service or find a published third-party audit of the Citadel VPN & WiFi Security app on its site.
+
 **Is this page kept up to date?**
 Prices and policies change. Each article shows the date we last checked them, and we re-verify before any update. We read every correction report and fix confirmed errors.
 
@@ -130,3 +133,4 @@ Read December 10, 2026.
 - Kape Technologies PLC, [Annual Report and Accounts 2021](https://www.annualreports.com/HostedData/AnnualReports/PDF/LSE_KAPE_2021.pdf).
 - AIM, [Notice of Cancellation of Admission to Trading on AIM, Kape Technologies PLC](https://www.proactiveinvestors.com/companies/13108/Kape-Technologies-PLC/rns/1317228) (May 31, 2023).
 - Review sites' own pages: [vpnMentor about](https://www.vpnmentor.com/about-us/); [Wizcase about](https://www.wizcase.com/about-us/).
+- Gry Hat Cybersecurity LLC, [Citadel AI VPN & WiFi Security Privacy Policy](https://www.citadelcyber.ai/privacy) (updated October 5, 2026; read December 26, 2026), [Terms & Conditions](https://www.citadelcyber.ai/terms) (updated November 4, 2026; read December 26, 2026) and [Apple App Store listing](https://apps.apple.com/us/app/citadel-vpn-wifi-security/id6762165977). CitadelVPN, [About CitadelVPN](https://citadelvpn.io/about/) (updated December 2026; read December 26, 2026).

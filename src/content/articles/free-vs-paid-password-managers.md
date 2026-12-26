@@ -81,6 +81,8 @@ Bitwarden's comparison of Free and Premium lists what Free does not include: the
 
 All prices below are in USD, read on December 21, 2026. "Regular" means the price the vendor lists without a first-year promotion.
 
+*Disclosure: The RoboForm link in this table is an affiliate link; other providers listed are not.*
+
 | Individual plan | Regular price (annual billing) | First-year promotion on Dec 21, 2026 | Renewal | Main additions over the vendor's free tier | Source model | Latest published third-party audit we found |
 |---|---|---|---|---|---|---|
 | Bitwarden Premium | $19.80 a year ($1.65 a month) | None shown | Not stated separately | Integrated authenticator (TOTP), 5 GB encrypted attachments, emergency access, vault health reports, Yubico OTP and Duo | Open source (server under AGPL-3.0) | 2025 assessments by Cure53, Unit 42 and Fracture Labs; 2025 cryptography report by ETH Zurich |

@@ -33,6 +33,27 @@ function section(table, tag) {
   return (table.children ?? []).find((c) => isEl(c) && c.tagName === tag);
 }
 
+const isAffMark = (n) =>
+  isEl(n) && n.tagName === 'span' && [].concat(n.properties?.className ?? n.properties?.class ?? []).includes('aff-mark');
+
+// Nodes to delete from a header cell: each .aff-mark span, plus the single space text node the affiliate plugin puts before it.
+function affMarkNodes(children) {
+  const out = [];
+  children.forEach((c, i) => {
+    if (!isAffMark(c)) return;
+    out.push(c);
+    const prev = children[i - 1];
+    if (prev && prev.type === 'text' && prev.value === ' ') out.push(prev);
+  });
+  return out;
+}
+
+// Copy of a cell's children without .aff-mark spans (and the space before each).
+function withoutAffMarks(children) {
+  const drop = new Set(affMarkNodes(children));
+  return children.filter((c) => !drop.has(c));
+}
+
 export function tablesPlugin() {
   return () => {
     let count = 0;
@@ -61,8 +82,14 @@ export function tablesPlugin() {
           if (promote) {
             for (const c of firstCells) {
               if (c.tagName !== 'td') continue;
-              ctx.replaceNode(c, el('th', { ...c.properties, scope: 'row' }, c.children ?? []));
+              // Row headers get no stacked "Affiliate link" marker (clean header cells).
+              ctx.replaceNode(c, el('th', { ...c.properties, scope: 'row' }, withoutAffMarks(c.children ?? [])));
             }
+          }
+          // Column headers (<th scope="col">) get no stacked "Affiliate link" marker either. Body <td> cells keep theirs.
+          for (const th of headCells) {
+            if (th.tagName !== 'th') continue;
+            for (const m of affMarkNodes(th.children ?? [])) ctx.removeNode(m);
           }
 
           // 1./4. name from caption, else nearest preceding heading
@@ -89,14 +116,15 @@ export function tablesPlugin() {
           const hint = cols >= 3;
           const hintId = `table-hint-${n}`;
 
-          // Merge preceding affiliate table notice (<aside id="aff-note-N">) into aria-describedby (Design 5.2).
+          // Merge preceding affiliate table notice (<aside id="aff-note-N">, or an italic <p id="aff-note-N">
+          // "*Disclosure: ...*" line that the affiliate plugin uses instead) into aria-describedby (Design 5.2).
           let affNoteId = '';
           if (parent && Array.isArray(parent.children)) {
             const idx = ctx.indexOf(table) ?? 0;
             for (let i = idx - 1; i >= 0; i -= 1) {
               const sib = parent.children[i];
               if (sib && sib.type === 'text' && !sib.value.trim()) continue;
-              if (isEl(sib) && sib.tagName === 'aside' && typeof sib.properties?.id === 'string' && sib.properties.id.startsWith('aff-note-')) {
+              if (isEl(sib) && (sib.tagName === 'aside' || sib.tagName === 'p') && typeof sib.properties?.id === 'string' && sib.properties.id.startsWith('aff-note-')) {
                 affNoteId = sib.properties.id;
               }
               break;

@@ -61,6 +61,8 @@ KeePassXC is a free, open-source desktop password manager. Its site says it is "
 
 All prices below are in USD, read on December 21, 2026. "Regular" means the price the vendor lists without a promotion.
 
+*Disclosure: The RoboForm link in this table is an affiliate link; other providers listed are not.*
+
 | Family plan | Regular price (annual billing) | First-year promotion on Dec 21, 2026 | Renewal | Users included | Source model | Emergency access or recovery | Latest published third-party audit we found |
 |---|---|---|---|---|---|---|---|
 | Bitwarden Families | $47.88 a year ($3.99 a month) | None shown | Not stated separately | Up to 6 | Open source (server under AGPL-3.0) | Emergency access (Premium feature, included for Families members) | 2025 assessments by Cure53, Unit 42 and Fracture Labs; 2025 cryptography report by ETH Zurich |

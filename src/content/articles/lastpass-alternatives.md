@@ -78,6 +78,8 @@ For a fuller comparison of what free and paid plans include, see [free vs paid p
 
 All prices below are in USD, read on December 21, 2026. "Regular" means the price listed without a first-year offer.
 
+*Disclosure: The RoboForm link in this table is an affiliate link; other providers listed are not.*
+
 | Option | Regular price (annual billing) | First-year price on Dec 21, 2026 | Renewal | LastPass import method documented | Latest published third-party audit we found |
 |---|---|---|---|---|---|
 | LastPass Premium (for reference) | $36 a year ($3 a month, "billed annually"), from LastPass's pricing data | None identified in the pricing data | Not stated separately | Not applicable | Certifications listed; no public pentest report found (see the audit ledger) |

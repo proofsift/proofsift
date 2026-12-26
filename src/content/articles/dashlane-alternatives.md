@@ -123,6 +123,8 @@ For a fuller comparison of what free and paid plans include, see [free vs paid p
 
 All prices below are in USD, read on December 24, 2026. "Regular" means the price listed without a first-year offer.
 
+*Disclosure: The RoboForm link in this table is an affiliate link; other providers listed are not.*
+
 | Option | Regular price (annual billing) | First-year price on Dec 24, 2026 | Renewal | Dashlane import method documented | Latest published third-party audit we found |
 |---|---|---|---|---|---|
 | Dashlane Premium (for reference) | US$64.99 a year (shown as US$5.42 a month, billed annually) | None shown on the rendered pricing page | "Renews automatically." | Not applicable | Trust Center lists a 2026 penetration test summary behind "Request access"; no public pentest report found |
