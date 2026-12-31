@@ -117,6 +117,7 @@ These are our reading of the sources, not test results.
 **Practical notes:**
 
 - Many services support neither yet. Keep a password manager for those, with the strongest second factor the site offers. For a household choosing one, see our [password manager guide for families](/articles/best-password-manager-for-families/).
+- If you decide to buy hardware keys, our [hardware security key buyer guide](/articles/best-hardware-security-keys/) compares models on connectors, passkey storage, FIPS validation and price.
 - Remove the weak fallbacks (SMS, security questions) on important accounts once your passkeys work, where the site allows.
 - Check your phone, browser and operating system support. Google's passkey page lists minimum versions, such as Android 9, iOS 16, Windows 10, macOS Ventura, ChromeOS 109 and Chrome 109 ([Google](https://support.google.com/accounts/answer/13548313)).
 
