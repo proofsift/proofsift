@@ -4,18 +4,17 @@ seoTitle: "Best Private Email Providers: Fastmail, Proton & Tuta"
 description: "Fastmail, Proton Mail, Tuta and StartMail compared on encryption, what stays readable, IMAP support, jurisdiction, free tiers and prices."
 slug: best-private-email-providers
 date: 2026-12-25
+updated: 2026-12-31
 author: "ProofSift Research"
 target_query: "best private email providers"
 category: "Privacy & Data Removal"
-affiliateDisclosure: false
+affiliateDisclosure: true
 testing: research-based
 lastChecked: 2026-12-25
 draft: false
 ---
 
 > This guide is research-based. It compares the official websites, pricing pages, security and encryption documentation, privacy policies, terms and transparency reports of Fastmail, Proton Mail, Tuta and StartMail, plus email standards documents, all read on **December 25, 2026**. We did not sign up for, send mail through, or test any provider ourselves. Every feature, limit and price below is what the provider's own pages say. Prices are shown in the currency each provider displayed; currency and VAT may vary by region, and prices change often, so check the provider's page before you pay.
->
-> This page has no affiliate links.
 
 ## TL;DR
 
@@ -53,7 +52,9 @@ A paid, ad-free provider gives you the first. Only some designs give you the thi
 
 ## Encryption architecture compared
 
-| | Fastmail | Proton Mail | Tuta | StartMail |
+*Disclosure: The Fastmail link in this table is an affiliate link; other providers listed are not.*
+
+| | [Fastmail](https://join.fastmail.com/proofsift-home#affiliate) | Proton Mail | Tuta | StartMail |
 |---|---|---|---|---|
 | End-to-end encryption between its own users | No. Fastmail says: "We don't offer end-to-end encryption in our own apps" | Yes, automatic | Yes, automatic | Only if OpenPGP is set up; OpenPGP operations in webmail run on the server |
 | Encrypted mail to outside recipients | Via PGP or S/MIME in third-party apps | Password-protected emails, or PGP | Password-protected emails | OpenPGP, or password-protected messages |
@@ -179,6 +180,8 @@ StartMail stores mail in an encrypted User Vault that is opened with your passwo
 
 *This article is educational and is not legal, financial, security or purchasing advice.*
 
+*Updated December 31, 2026: we added an affiliate link to Fastmail. Our comparison is unchanged.*
+
 ## Sources
 
 Read December 25, 2026.
@@ -193,7 +196,7 @@ Read December 25, 2026.
 
 **Tuta**
 - Tuta, [Pricing](https://tuta.com/pricing), [Encryption](https://tuta.com/encryption), [Security](https://tuta.com/security), [Open source](https://tuta.com/open-source), [Tuta Offers Post Quantum Cryptography For Email](https://tuta.com/blog/post-quantum-cryptography) (published August 26, 2026), [Transparency Report & Warrant Canary](https://tuta.com/blog/transparency-report) (updated July 1, 2026) and [Terms](https://tuta.com/terms).
-- Christian Holler, Tibor Jager and Tom Neuschulten, [Migrating to Hybrid Cryptography in Practice: The TutaCrypt Protocol and Its Security](https://cic.iacr.org/p/3/2/15), IACR Communications in Cryptology.
+- Christian Holler, Tibor Jager and Tom Neuschulten, [Migrating to Hybrid Cryptography in Practice: The TutaCrypt Protocol and Its Security](https://web.archive.org/web/20260906122050/https://cic.iacr.org/p/3/2/15), IACR Communications in Cryptology.
 
 **StartMail**
 - StartMail, [Pricing](https://www.startmail.com/pricing/), [Features](https://www.startmail.com/features), [Encrypted Email](https://www.startmail.com/encrypted-email), [Technical white paper](https://www.startmail.com/whitepaper), [Privacy Policy](https://www.startmail.com/privacy/), [Terms of service](https://www.startmail.com/terms-of-service) and [Transparency Report](https://www.startmail.com/transparency) (February 4, 2026).

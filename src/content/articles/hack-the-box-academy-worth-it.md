@@ -4,6 +4,7 @@ seoTitle: "Is Hack The Box Academy Worth It? Labs, VIP+ & Cost"
 description: "Start free with free beginner modules & 200 cubes. Compare HTB Academy vs VIP+ and PRO, monthly vs annual plans, and estimated CPTS route costs (Dec 2026)."
 slug: hack-the-box-academy-worth-it
 date: 2026-12-10
+updated: 2026-12-31
 author: "ProofSift Research"
 target_query: "hack the box academy worth it"
 category: "Learning/Certs"
@@ -90,9 +91,12 @@ Other routes exist that we have not priced in this article: OffSec's courses and
 4. **Studying for a year and taking CJCA and CPTS?** **Silver Annual** can make sense. HTB says annual plans cannot be downgraded to monthly, though you can cancel to stop renewal.
 5. **Want to hack real machines, not courses?** Add **VIP+** later.
 
-As of December 10, 2026, HTB lists a temporary promotion on its [Academy news page](https://academy.hackthebox.com/news/get-10-off-htb-academy-silver-and-gold-annual-subscriptions) (dated December 2, 2026): promo code ACAD10OFF2026 gives 10% off Silver Annual or Gold Annual, ending December 31, 2026 at 20:00 UTC. HTB adds that the offer "may be available for a longer period to specific users." We did not test the code at checkout. The break-even figures above use list prices. With the 10% code, Silver Annual would cost $495, and by our arithmetic the break-even against Silver Monthly would drop to about 9.5 months, or about 6 months if you would also take CJCA.
+In December 2026, HTB listed a temporary 10% promotion on Silver Annual and Gold Annual on its [Academy news page](https://academy.hackthebox.com/news/get-10-off-htb-academy-silver-and-gold-annual-subscriptions), valid until December 31, 2026 at 20:00 UTC, though HTB said the offer "may be available for a longer period to specific users." The break-even figures above use list prices; check HTB's pricing page for any current offer before you buy.
 
 ## FAQ
+
+**How many cubes are rewarded back for completing a Tier 0 module?**
+0 cubes. HTB's help center says "Completing a Tier 0 Module does not award any Cubes," and the Academy FAQ table lists Tier 0 as "0 (Free)" to unlock with a "Reward Back" of 0. The same table lists 10 cubes back for Tier I, 20 for Tier II, 100 for Tier III and 200 for Tier IV.
 
 **Is Hack The Box Academy worth it for beginners?**
 Test it free before paying. Every account gets all Tier 0 modules and 200 cubes at no cost, which lets you try the browser-based Pwnbox and Fundamental modules without a card. If you have never used a Linux terminal, start with those free modules before buying a monthly or annual plan.
@@ -116,6 +120,7 @@ HTB says it accepts Visa, MasterCard, American Express and PayPal. The free tier
 Read December 10, 2026.
 
 - Hack The Box, [Academy Subscriptions (help center)](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions) and [HTB Labs Subscriptions](https://help.hackthebox.com/en/articles/7257535-htb-labs-subscriptions).
+- Hack The Box, [Academy Modules & Paths (help center)](https://help.hackthebox.com/en/articles/12741910-academy-modules-paths), read December 31, 2026.
 - Hack The Box, [Pricing changes on HTB Academy](https://www.hackthebox.com/blog/new-academy-pricing) (effective October 12, 2026).
 - Hack The Box Academy, [FAQ](https://academy.hackthebox.com/faq), [HTB CPTS certification page](https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist) and [Penetration Tester path](https://academy.hackthebox.com/path/preview/penetration-tester).
 - Hack The Box Academy, [Get 10% off HTB Academy Silver and Gold Annual subscriptions](https://academy.hackthebox.com/news/get-10-off-htb-academy-silver-and-gold-annual-subscriptions) (December 2, 2026).

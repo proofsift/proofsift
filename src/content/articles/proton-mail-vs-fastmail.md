@@ -4,10 +4,11 @@ seoTitle: "Proton Mail vs Fastmail: Encryption, Apps, Prices"
 description: "Proton Mail vs Fastmail compared on zero-access encryption, metadata, Bridge vs IMAP and JMAP, search, aliases, domains, jurisdiction and prices."
 slug: proton-mail-vs-fastmail
 date: 2026-12-26
+updated: 2026-12-31
 author: "ProofSift Research"
 target_query: "proton mail vs fastmail"
 category: "Privacy & Data Removal"
-affiliateDisclosure: false
+affiliateDisclosure: true
 testing: research-based
 lastChecked: 2026-12-26
 draft: false
@@ -15,7 +16,7 @@ draft: false
 
 > This guide is research-based. It compares Proton Mail's and Fastmail's own pricing, plan, security, privacy, support and transparency pages, plus Australian government guidance on industry assistance laws, read on **December 25–26, 2026**. We did not subscribe to, install, or test Proton Mail or Fastmail; this comparison is based on published vendor documentation, pricing pages, transparency reports, and security documentation. Prices are shown in the currency each provider displayed; currency and tax may vary by region, and prices change often, so check each provider's page before you pay.
 >
-> This page has no affiliate links.
+> ProofSift may earn a commission if you sign up for Fastmail through the link on this page. We have no affiliate relationship with Proton and earn nothing from it.
 
 ## TL;DR
 
@@ -31,7 +32,9 @@ draft: false
 
 All details were read on the providers' official pages on **December 25–26, 2026**.
 
-| | [Proton Mail](https://proton.me/mail) | [Fastmail](https://www.fastmail.com/) |
+*Disclosure: The Fastmail link in this table is an affiliate link; Proton Mail is not.*
+
+| | [Proton Mail](https://proton.me/mail) | [Fastmail](https://join.fastmail.com/proofsift-home#affiliate) |
 |---|---|---|
 | Company and jurisdiction | Proton AG, Geneva, Switzerland | Fastmail Pty Ltd, Melbourne, Australia; subject to Australian law |
 | Where data is stored | Proton says it is incorporated and headquartered in Switzerland | US or EU (Amsterdam) data residency, EU option since August 2026; with the EU option, a replica, backups, logs and debug systems stay in the US |
@@ -209,6 +212,8 @@ Proton says subject lines and recipient/sender email addresses are "encrypted, b
 Fastmail's servers are in the USA (Philadelphia and St. Louis) and the Netherlands (Amsterdam). Customers can choose US or EU data residency; with the EU option, a replica, backups, logs and debug systems remain in the US. Fastmail is an Australian company subject to Australian law.
 
 *This article is educational and is not legal, security or purchasing advice.*
+
+*Updated December 31, 2026: we added an affiliate link to Fastmail. Our comparison is unchanged.*
 
 ## Sources
 

@@ -19,7 +19,7 @@ draft: false
 
 ## TL;DR
 
-- **You can opt out of most people-search sites yourself, for free.** The FTC says there are two ways to opt out: "do it on your own, one by one, for free, or pay a service to opt out for you." (Source: FTC article, [archived copy, November 2, 2026](https://web.archive.org/web/20261102162544/https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information); as of November 2, 2026; the guidance may have changed — use the [live page](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information).)
+- **You can opt out of most people-search sites yourself, for free.** The FTC says there are two ways to opt out: "do it on your own, one by one, for free, or pay a service to opt out for you." (Source: FTC article, [archived copy, November 2, 2026](https://web.archive.org/web/20261102162544/https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information); as of November 2, 2026; the guidance may have changed; the live FTC page returned an error when we last checked on December 31, 2026.)
 - **Most sites follow one of two patterns.** Either you paste the web address (URL) of your listing (Spokeo, Whitepages), or you enter your name and email, get a link by email, then fill in a form (USPhoneBook, FastPeopleSearch, BeenVerified). Most of the sites whose steps we could read confirm the request by email.
 - **Watch for fees and phone calls.** MyLife's FAQ says that if you verify and remove your information by phone, "a service fee may apply." Whitepages' automated tool asks for a phone number, but it also offers a web form or email route for people who would rather not give one.
 - **One request can cover several brands.** PeopleConnect's free Suppression Center covers name searches on TruthFinder, Instant Checkmate, Intelius and US Search.
@@ -28,7 +28,7 @@ draft: false
 
 ## Before you start
 
-**What these sites are.** The FTC describes people-search sites (also called people-finder sites) as a type of data broker. They "collect personal information about us from a variety of sources, compile it into a report, and sell those reports to anyone willing to pay for them." Sources can include other data brokers, public social media profiles, and public records such as property, voter registration and court records. A report can show your age, current and past addresses, relatives' names and addresses, and more. (Source: FTC article, [archived copy, November 2, 2026](https://web.archive.org/web/20261102162544/https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information); as of November 2, 2026; the process may have changed — use the [live page](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information).)
+**What these sites are.** The FTC describes people-search sites (also called people-finder sites) as a type of data broker. They "collect personal information about us from a variety of sources, compile it into a report, and sell those reports to anyone willing to pay for them." Sources can include other data brokers, public social media profiles, and public records such as property, voter registration and court records. A report can show your age, current and past addresses, relatives' names and addresses, and more. (Source: FTC article, [archived copy, November 2, 2026](https://web.archive.org/web/20261102162544/https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information); as of November 2, 2026; the process may have changed; the live FTC page returned an error when we last checked on December 31, 2026.)
 
 **What opting out does, and doesn't.** According to the FTC:
 
@@ -45,7 +45,7 @@ draft: false
 
 ## Step 1: find your listings
 
-The FTC's own steps are short (Source: FTC article, [archived copy, November 2, 2026](https://web.archive.org/web/20261102162544/https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information); as of November 2, 2026; the process may have changed — use the [live page](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information).):
+The FTC's own steps are short (Source: FTC article, [archived copy, November 2, 2026](https://web.archive.org/web/20261102162544/https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information); as of November 2, 2026; the process may have changed; the live FTC page returned an error when we last checked on December 31, 2026.):
 
 1. Search for your name or other identifying information on a people-search site. Start with information like a phone number or address.
 2. If you find a report about you, look for a link or information about opting out, and follow the steps. If you can't find an opt-out link, search online for the site's name plus "opt out" or "remove my information".
@@ -243,7 +243,7 @@ DROP covers registered data brokers: CalPrivacy says "over 600." It is for Calif
 
 Read December 17, 2026.
 
-- FTC, [What To Know About People Search Sites That Sell Your Information](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information) (live page could not be opened on December 17, 2026; read from the [archived copy, November 2, 2026](https://web.archive.org/web/20261102162544/https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information)).
+- FTC, [What To Know About People Search Sites That Sell Your Information](https://web.archive.org/web/20261102162544/https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information) (live page could not be opened on December 17, 2026; read from the [archived copy, November 2, 2026](https://web.archive.org/web/20261102162544/https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information)).
 - Spokeo, [opt-out page](https://www.spokeo.com/optout).
 - Whitepages, [Consumer Privacy Rights](https://www.whitepages.com/opt-out) (updated December 2, 2026) and [suppression requests](https://www.whitepages.com/suppression-requests).
 - BeenVerified, [How do I remove my name from BeenVerified's people search results?](https://support.beenverified.com/hc/en-us/articles/222411908-How-do-I-remove-my-name-from-BeenVerified-s-people-search-results) (updated January 6, 2026).

@@ -97,7 +97,7 @@ The items below are what we check from published sources in each category.
 
 ### Antivirus
 
-- **We do not run a malware lab and don't claim to.** We rely on independent labs such as [AV-TEST](https://www.av-test.org/en/about-the-institute/test-procedures/) and [AV-Comparatives](https://www.av-comparatives.org/test-methods/). We cite only a product's award or certification status from those labs, and link the lab's own page. We do not publish lab figures or scores, and we note where a product was not covered.
+- **We do not run a malware lab and don't claim to.** We rely on independent labs such as [AV-TEST](https://www.av-test.org/en/about-the-institute-2025/test-procedures/) and [AV-Comparatives](https://www.av-comparatives.org/test-methods/). We cite only a product's award or certification status from those labs, and link the lab's own page. We do not publish lab figures or scores, and we note where a product was not covered.
 - **Research (always):** vendor ownership, privacy policy and data collection, pricing and renewal terms.
 
 ## Limits of research
@@ -123,7 +123,7 @@ If you find an error, an outdated fact or something you can't verify, email **he
 | W3C Web Authentication | The WebAuthn standard | [w3.org/TR/webauthn-3](https://www.w3.org/TR/webauthn-3/) |
 | passkeys.dev | Community passkey documentation | [passkeys.dev](https://passkeys.dev/) |
 | OWASP Password Storage Cheat Sheet | What good password storage and key derivation look like | [owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) |
-| AV-TEST | Independent antivirus test results and methods | [av-test.org](https://www.av-test.org/en/) · [test procedures](https://www.av-test.org/en/about-the-institute/test-procedures/) |
+| AV-TEST | Independent antivirus test results and methods | [av-test.org](https://www.av-test.org/en/) · [test procedures](https://www.av-test.org/en/about-the-institute-2025/test-procedures/) |
 | AV-Comparatives | Independent antivirus test results and methods | [av-comparatives.org](https://www.av-comparatives.org/) · [test methods](https://www.av-comparatives.org/test-methods/) |
 | Consumer Reports | 2024 study of people-search removal services | [report (PDF)](https://innovation.consumerreports.org/wp-content/uploads/2024/08/Data-Defense_-Evaluating-People-Search-Site-Removal-Services-.pdf) · [press release](https://advocacy.consumerreports.org/press_release/consumer-reports-evaluation-of-people-search-site-removal-services-finds-that-they-are-largely-ineffective/) |
 | ICAEW on assurance levels | Reading audits: limited vs reasonable assurance | [icaew.com](https://www.icaew.com/technical/audit-and-assurance/assurance/process/scoping/assurance-decision/limited-assurance-vs-reasonable-assurance) |

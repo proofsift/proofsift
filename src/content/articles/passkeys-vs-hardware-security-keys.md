@@ -4,6 +4,7 @@ seoTitle: "Passkeys vs Hardware Security Keys: Synced vs Physical"
 description: "Passkeys are credentials; hardware security keys store them. Compare synced passkeys vs YubiKey-style device-bound keys on phishing, recovery & cost."
 slug: passkeys-vs-hardware-security-keys
 date: 2026-12-10
+updated: 2026-12-31
 author: "ProofSift Research"
 target_query: "passkeys vs security keys"
 category: "Security Keys"
@@ -139,6 +140,9 @@ With synced passkeys, you can restore them by signing in to your provider on a n
 
 **Can passkeys be phished?**
 The passkey itself is tied to the genuine website, so a fake site can't use it. The practical risk is account fallbacks: if a service still lets you in with a password or SMS code, attackers target those instead.
+
+**Should I use passkeys or a hardware security key for business banking or payment accounts?**
+Start with what the bank or payment provider supports, because a passkey or security key only helps on an account that offers FIDO2 sign-in. Where it does, synced passkeys and hardware security keys are equally phishing-resistant at sign-in: FIDO says that protection "is achieved at sign-in whether or not the cryptographic keys are bound to hardware." A hardware security key is the stronger choice if you want a credential that stays on one device, which NIST requires at its highest assurance level, AAL3, where syncable authenticators "SHALL NOT be used." Either way, remove weaker fallbacks such as SMS codes where the provider allows it, because attackers target those instead.
 
 **Do I need both?**
 Not necessarily. Many people will do fine with synced passkeys. People at higher risk, or who want a recovery path that doesn't depend on a cloud account, should add hardware keys. Buy at least two so you have a backup.
