@@ -25,6 +25,7 @@ draft: false
 - **Export as CSV, not DASH, to move to another manager.** Dashlane says DASH files "work only with Dashlane." A CSV export comes as a ZIP file with separate CSV files, and Dashlane says passkeys, Secure Note attachments and "secrets" cannot be exported to CSV.
 - **The export is not encrypted.** Dashlane says "CSV files aren't encrypted, and others can read them," and recommends deleting the ZIP file and all CSV files afterwards.
 - **Switching from LastPass instead?** See our separate guide to [LastPass alternatives](/articles/lastpass-alternatives/), which covers LastPass's own export limits.
+- **Switching from Keeper instead?** See our guide to [moving from Keeper to another password manager](/articles/keeper-alternatives/), with Keeper export and import notes.
 
 ## What happened to Dashlane Free
 

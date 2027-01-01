@@ -4,7 +4,7 @@ seoTitle: "Do Data Broker Removal Services Work? Study Results"
 description: "Consumer Reports found 35% of profiles removed (4%–68% by service); a 2025 study found 48.2%. What works, what doesn't, and free options like DROP."
 slug: do-data-broker-removal-services-work
 date: 2026-12-10
-updated: 2026-12-21
+updated: 2027-01-01
 author: "ProofSift Research"
 target_query: "do data broker removal services work"
 category: "Privacy & Data Removal"
@@ -112,6 +112,7 @@ It is less reasonable if you are in California and willing to use DROP, or if yo
 
 - **What its pricing page says (read December 10, 2026):** Standard is listed at $7.99 a month, billed annually at $95.88, covering 420+ data broker sites. Unlimited is $14.99 a month ($179.88 billed annually) and adds custom removal requests and live phone support. The page shows crossed-out higher prices next to these amounts, and its FAQ says a standard monthly plan costs $15.98 a month. Incogni's checkout page says the subscription "will automatically renew for the same duration at (price may change) unless you cancel before the renewal date," and that Incogni will notify you in advance of the renewal price and any changes ([Incogni checkout](https://incogni.com/checkout?plan=standard-annual)). So the renewal price is not fixed on the pages we read ([Incogni pricing](https://incogni.com/pricing)).
 - **Evidence:** Incogni was **not** in Consumer Reports' test. It was in the 2025 paper, where it had the highest average removal rate of the four services (76.6% at 30 days, service-reported). That is a better result than the other services in that paper, but it is a single small study, over 30 days, with removal status coming from the service.
+- **Incogni compared with Optery:** our [Incogni vs Optery comparison](/articles/incogni-vs-optery/) covers the countries each service says it serves, prices, proof of removal and what the studies show.
 - **Alternatives with higher scores in the older CR test:** Optery and EasyOptOuts. Their current official prices (read December 10, 2026) match CR's 2024 figures. EasyOptOuts' homepage says "It's just $19.99/year" ([EasyOptOuts](https://easyoptouts.com/)). Optery's pricing page lists Ultimate at $20.70 a month billed yearly, "$249 billed yearly" ([Optery pricing](https://get.optery.com/l8twl21nbfiq#affiliate), read December 10, 2026). We did not compare coverage. For a hands-off, recurring service, those are the other names with independent results.
 
 We do not recommend a single winner. The evidence does not support one.

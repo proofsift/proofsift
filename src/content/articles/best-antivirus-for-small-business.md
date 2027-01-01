@@ -68,7 +68,7 @@ We report only whether each product received each lab's award or certification. 
 1. **The labs give the same award to each product they tested.** AV-Comparatives approved all three in both of its 2026 rounds. AV-TEST marks all three "Top Product", though the latest entries are from different months. SE Labs gave the AAA award to all six products in its small-business test, including Bitdefender, ESET and Microsoft. So the awards do not pick a winner among them.
 2. **The tested editions differ from the small plans.** AV-Comparatives tested "Bitdefender GravityZone Business Security Premium," "ESET PROTECT Entry with ESET PROTECT Cloud" and "Microsoft Defender Antivirus with MEM." SE Labs tested a product it calls "Bitdefender Small Office Security." AV-TEST's latest entries are for "Bitdefender Business Security Enterprise" and "ESET PROTECT Advanced", and SE Labs tested "ESET Endpoint Security". We could not confirm that each is identical to the plan you would buy.
 3. **Award dates differ.** AV-TEST's latest entries are from December 2025 for Bitdefender and ESET and October 2026 for Microsoft.
-4. **Windows only.** These labs tested Windows PCs. None of this says anything about Macs or phones.
+4. **Windows only.** These labs tested Windows PCs. None of this says anything about Macs or phones. For Macs, our guide to the [best antivirus for Mac](/articles/best-antivirus-for-mac/) covers what macOS protects on its own and the 2026 Mac lab results.
 
 ### One name you will see in top lists: Kaspersky
 

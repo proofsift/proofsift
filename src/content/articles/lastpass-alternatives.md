@@ -24,6 +24,8 @@ draft: false
 - **A LastPass CSV export is not complete.** LastPass says exporting attachments and TOTP codes for password items is not supported, and that custom item types and custom fields are not supported during export.
 - **The export file holds your passwords unprotected.** Bitwarden, KeePassXC, Apple, Google and RoboForm all tell users to delete the exported file after importing. Delete it, and empty your Trash or Recycle Bin, once you have checked the import.
 - **Moving old passwords is not the same as changing them.** If your vault was in the 2022 LastPass incident, review the passwords it held — especially if your master password did not meet LastPass's default settings — starting with email and financial accounts. See our [password manager breach history](/articles/password-manager-breach-history/).
+- **Leaving Keeper instead?** Our guide to [alternatives to Keeper for individuals and families](/articles/keeper-alternatives/) compares free and paid options and explains which Keeper export format each one imports.
+- **Leaving Dashlane instead?** Our guide to [Dashlane alternatives after the end of Dashlane Free](/articles/dashlane-alternatives/) covers Dashlane's CSV, DASH and Credential Exchange exports.
 
 ## Why people leave LastPass
 

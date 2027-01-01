@@ -4,7 +4,7 @@ seoTitle: "Best Private Email Providers: Fastmail, Proton & Tuta"
 description: "Fastmail, Proton Mail, Tuta and StartMail compared on encryption, what stays readable, IMAP support, jurisdiction, free tiers and prices."
 slug: best-private-email-providers
 date: 2026-12-25
-updated: 2026-12-31
+updated: 2027-01-01
 author: "ProofSift Research"
 target_query: "best private email providers"
 category: "Privacy & Data Removal"
@@ -24,6 +24,7 @@ draft: false
 - **Free options exist.** Proton Free (1 GB, 1 email address) and Tuta Free (1 GB) both include end-to-end encryption between users of the same service. Fastmail and StartMail have no permanent free plan; they offer trials of up to 30 days and 7 days.
 - **Entry paid annual prices, read on December 25, 2026:** Tuta Revolutionary €3 a month paid yearly (about €36 a year, including taxes), Proton Mail Plus $47.88 a year, StartMail Personal $59.88 a year (including VAT), and Fastmail Individual $60 for 12 months (tax-exclusive).
 - **Standard mail apps:** Fastmail and StartMail support IMAP and SMTP directly. Proton Mail needs the Proton Mail Bridge desktop app, which requires a paid plan. Tuta does not offer IMAP.
+- **Deciding between two of them?** Our [Proton Mail vs Fastmail comparison](/articles/proton-mail-vs-fastmail/) looks at encryption, desktop mail apps, search, aliases, jurisdiction and prices for those two.
 
 ## What "private email" can and cannot do
 
@@ -99,6 +100,8 @@ The sections below explain each row.
 **Desktop mail apps.** Proton Mail Bridge "lets you add your Proton Mail account to your favorite email client via IMAP/SMTP by creating a local email server on your computer." It "is available only with a paid plan that includes Proton Mail."
 
 **Post-quantum protection.** Proton says post-quantum protection is available "on all plans including free" and must be enabled by the user. It applies to new encrypted emails and "does not retroactively re-encrypt emails that are already in your mailbox, for now." It is being rolled out gradually. For background, see [Quantum Computing and Encryption](/articles/quantum-computing-and-encryption/).
+
+Proton also offers file storage. We compare [Proton Drive with pCloud](/articles/pcloud-vs-proton-drive/) on default encryption, lifetime plans, prices and Linux.
 
 **Price and plans.** Proton Free is $0 with 1 GB. Mail Plus is $4.99 a month, or $3.99 a month billed yearly ("Billed at $47.88 every 12 months"), with 15 GB storage, 10 email addresses and 1 custom domain. Proton Unlimited is $9.99 a month billed yearly ($119.88 every 12 months), with 500 GB and 3 custom domains. Proton lists a 30-day money-back guarantee. Proton's plans support page lists Mail Plus at "€4.99/month or €47.88 for one year", so the currency shown depends on region.
 

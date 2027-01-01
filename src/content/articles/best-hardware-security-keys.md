@@ -153,7 +153,7 @@ If a key is stolen rather than lost, the thief still needs your key PIN or finge
 
 - **Weaker fallback methods.** If an account still accepts a text-message code, an app code or a password reset by email, an attacker can target those instead. Microsoft warns that attackers use "downgrade techniques" to bypass stronger protections.
 - **One-time codes stored on the key.** A multi-protocol key can hold TOTP codes, but NIST says OTP authentication is not phishing-resistant.
-- **Malware and stolen sessions.** A key protects the sign-in. It doesn't stop malware on an already signed-in device, or theft of a session after you sign in.
+- **Malware and stolen sessions.** A key protects the sign-in. It doesn't stop malware on an already signed-in device, or theft of a session after you sign in. On a Mac, our guide to [Mac antivirus options and what macOS protects on its own](/articles/best-antivirus-for-mac/) covers built-in protection and the 2026 lab results.
 - **Someone who has your key and its PIN.** A key is "something you have". Keep the PIN private and the key with you or stored safely.
 - **Accounts that don't support keys.** Many sites still don't offer security keys or passkeys.
 - **Lockout from poor planning.** Without a backup key or saved recovery codes, losing a key can lock you out, as Apple and Bitwarden warn.

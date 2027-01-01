@@ -4,7 +4,7 @@ seoTitle: "Passkeys vs Hardware Security Keys: Synced vs Physical"
 description: "Passkeys are credentials; hardware security keys store them. Compare synced passkeys vs YubiKey-style device-bound keys on phishing, recovery & cost."
 slug: passkeys-vs-hardware-security-keys
 date: 2026-12-10
-updated: 2026-12-31
+updated: 2027-01-01
 author: "ProofSift Research"
 target_query: "passkeys vs security keys"
 category: "Security Keys"
@@ -125,7 +125,7 @@ These are our reading of the sources, not test results.
 
 - **A hardware key can hold passkeys**, and Google lets you create a passkey on a FIDO2 hardware security key ([Google](https://support.google.com/accounts/answer/13548313)).
 - **Your phone can act like a key for your computer.** You sign in on a computer by scanning a QR code with a phone that holds the passkey, and the devices check proximity over Bluetooth ([Google](https://support.google.com/accounts/answer/13548313); [FIDO FAQ](https://fidoalliance.org/passkeys/)).
-- **Password managers can store passkeys.** FIDO lists third-party providers such as 1Password and Dashlane; Proton says Proton Pass supports passkeys in its browser extension and on Android and iOS ([Proton](https://proton.me/support/pass-use-passkeys)). If you want a manager that is separate from your phone maker's cloud, third-party password managers such as 1Password, Dashlane and Proton Pass are options. We haven't tested them.
+- **Password managers can store passkeys.** FIDO lists third-party providers such as 1Password and Dashlane; Proton says Proton Pass supports passkeys in its browser extension and on Android and iOS ([Proton](https://proton.me/support/pass-use-passkeys)). If you want a manager that is separate from your phone maker's cloud, third-party password managers such as 1Password, Dashlane and Proton Pass are options. We haven't tested them. If you are moving away from Dashlane, our guide to [Dashlane alternatives](/articles/dashlane-alternatives/) compares free and paid replacements and explains which Dashlane export to use.
 - **They coexist on one account.** Google, for example, lets you keep passkeys and security keys together and says adding a passkey doesn't change other authentication or recovery factors.
 
 ## FAQ

@@ -26,6 +26,7 @@ draft: false
 - **The gaps are mostly about other devices and other people.** The separate Microsoft Defender app, which adds phone and Mac protection, identity monitoring and one dashboard, requires a Microsoft 365 Personal, Family or Premium subscription.
 - **A paid home suite is a choice about features, not a verdict from the labs.** Several other products, some paid and some free, earned higher AV-Comparatives consumer awards than Defender in 2026; others earned the same or lower. We don't rank them.
 - **For a business, see** [best antivirus for small business](/articles/best-antivirus-for-small-business/).
+- **For a Mac, see** [built-in macOS protection and the 2026 Mac antivirus lab results](/articles/best-antivirus-for-mac/).
 
 ## What "Windows Defender" means now
 

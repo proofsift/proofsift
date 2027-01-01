@@ -175,7 +175,7 @@ No vendor is breach-proof, so the useful question is how it handles incidents. T
 
 For a business buying decision that also weighs price and admin features, see our [password manager guide for small businesses](/articles/best-password-manager-for-small-business/).
 
-For family plans and sharing passwords within a household, see our [password manager guide for families](/articles/best-password-manager-for-families/).
+For family plans and sharing passwords within a household, see our [password manager guide for families](/articles/best-password-manager-for-families/). If you are thinking of leaving Keeper, our guide to [Keeper alternatives](/articles/keeper-alternatives/) compares free and paid password managers for individuals and families, with Keeper export and import notes.
 
 ## FAQ
 

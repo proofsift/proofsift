@@ -89,7 +89,7 @@ Sources: [Proton Drive](https://proton.me/drive), [Sync.com free storage](https:
 | Ultra 10 TB | $29.99 | $299.99 | $1,499 |
 | pCloud Encryption add-on | $4.99 | $49.99 | $150 |
 
-Sources: [pCloud pricing](https://www.pcloud.com/cloud-storage-pricing-plans.html), [pCloud Encryption](https://www.pcloud.com/encrypted-cloud-storage). The pricing page also lists Family lifetime plans and marks pCloud Encryption as "Not included" on them; a "3in1 Bundle" lists pCloud Encryption as included. pCloud's terms say fees are exclusive of VAT and similar taxes. A paid pCloud plan plus the Encryption add-on therefore costs more than the storage plan alone: for example, Premium 500 GB annual ($49.99) plus Encryption annual ($49.99) comes to $99.98 per year before taxes.
+Sources: [pCloud pricing](https://www.pcloud.com/cloud-storage-pricing-plans.html), [pCloud Encryption](https://www.pcloud.com/encrypted-cloud-storage). pCloud also sells Family lifetime plans for up to 5 users. As of January 1, 2027, the [pCloud Family](https://www.pcloud.com/family) page lists Family 2 TB for $749 and Family 10 TB for $1,849, and does not say whether pCloud Encryption is included. *Updated January 1, 2027: this page previously said pCloud marked Encryption as "Not included" on Family plans and mentioned a "3in1 Bundle" that pCloud no longer shows.* pCloud's terms say fees are exclusive of VAT and similar taxes. A paid pCloud plan plus the Encryption add-on therefore costs more than the storage plan alone: for example, Premium 500 GB annual ($49.99) plus Encryption annual ($49.99) comes to $99.98 per year before taxes.
 
 **Lifetime plans.** pCloud's terms define the term precisely: "A lifetime plan is in effect for the duration of the lifetime of the account owner or 99 years, whichever is shorter." The same terms say pCloud may change or discontinue services, and that "If pCloud ceases operation, your account will be terminated", with no refund of fees paid if an account is terminated under that section. A lifetime plan is therefore a long-term prepayment that depends on the company continuing to operate, not a guarantee of storage forever.
 
@@ -99,7 +99,7 @@ Sources: [pCloud pricing](https://www.pcloud.com/cloud-storage-pricing-plans.htm
 
 ## Proton Drive: client-side encryption by default, including on the free plan
 
-**Company and jurisdiction.** Proton Drive is run by Proton AG, based in Geneva, Switzerland. Proton says it is "based in Switzerland, so your files benefit from some of the world's strictest privacy laws, keeping out of US and UK jurisdiction" ([Proton Drive](https://proton.me/drive)).
+**Company and jurisdiction.** Proton Drive is run by Proton AG, based in Geneva, Switzerland. Proton says it is "based in Switzerland, so your files benefit from some of the world's strictest privacy laws, keeping out of US and UK jurisdiction" ([Proton Drive](https://proton.me/drive)). For Proton's email service compared with Fastmail, see [Proton Mail vs Fastmail](/articles/proton-mail-vs-fastmail/).
 
 **Encryption.** Proton says: "We encrypt your files, their names, and more right on your device before they're uploaded to the cloud." Its security page says no one, "not even Proton, can access your files and folders or see their names without your permission". Proton Drive uses OpenPGP and elliptic-curve cryptography (Curve25519), splits large files into 4 MB chunks where "Each chunk is signed with a hash to prevent removal or reordering", and uses digital signatures "to verify the authenticity of your files and folders" ([Proton Drive security](https://proton.me/drive/security)).
 
@@ -118,6 +118,8 @@ Source: [Proton Drive pricing](https://proton.me/drive/pricing). The Drive Plus 
 **Open source and audits.** Proton says it has "made all our apps and encryption libraries open source" and that "Proton Drive has been audited by Securitum, a leading European security auditor. We always publish these audit reports". The Drive security page links to the audit report from Proton's open-source page ([Proton open source](https://proton.me/community/open-source)). Proton Drive was not among the five services examined in the 2024 ETH Zurich study discussed below.
 
 **Apps and Linux.** Proton's download page lists desktop apps for Windows and macOS, mobile apps for iOS and Android, a web app, and a command-line interface: "Download the Proton Drive CLI (command-line interface) for Linux, macOS, or Windows". Proton's roadmap records the CLI launch on June 9, 2026, and a January 26, 2026 entry says the road ahead includes "ultimately a Linux client" ([Proton Drive download](https://proton.me/drive/download), [Proton Drive roadmap](https://proton.me/drive/roadmap)). As of December 25, 2026, we found no official Proton Drive desktop sync app for Linux; Linux users have the CLI and the web app.
+
+For a direct comparison of pCloud and Proton Drive, including lifetime-plan break-even math and Linux support, see [pCloud vs Proton Drive](/articles/pcloud-vs-proton-drive/).
 
 ## Tresorit: client-side encryption by default, business focus
 
@@ -216,7 +218,7 @@ There is no single winner. These are trade-offs, not rankings.
 - **You prefer a one-time payment.** pCloud sells lifetime plans, but its terms define lifetime as the account owner's lifetime or 99 years, whichever is shorter, and the service depends on the company continuing to operate. Adding client-side encryption means also buying pCloud Encryption.
 - **Jurisdiction matters to you.** pCloud and Proton are Swiss companies; pCloud also lets you pick EU or US storage. Tresorit is part of Swiss Post, with customer data assigned to Ireland unless data residency options apply. Sync.com stores data in Canada, and US customers contract with its Delaware corporation.
 
-Whatever service you choose, protect the account itself with a strong, unique password and two-factor authentication or a passkey. See [passkeys vs hardware security keys](/articles/passkeys-vs-hardware-security-keys/) and [free vs paid password managers](/articles/free-vs-paid-password-managers/). If you lose the passphrase for a client-side encrypted folder, the provider generally cannot recover it, as pCloud's terms state for its Crypto folder.
+Whatever service you choose, protect the account itself with a strong, unique password and two-factor authentication or a passkey. See [passkeys vs hardware security keys](/articles/passkeys-vs-hardware-security-keys/) and [free vs paid password managers](/articles/free-vs-paid-password-managers/). If you lose the passphrase for a client-side encrypted folder, the provider generally cannot recover it, as pCloud's terms state for its Crypto folder. If you are also choosing an email provider, our comparison of the [best private email providers](/articles/best-private-email-providers/) covers Fastmail, Proton Mail, Tuta and StartMail.
 
 ## FAQ
 

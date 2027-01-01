@@ -86,7 +86,7 @@ Proton's Drive page describes its storage as having "no ads, no AI training, no 
 | Ultra 10 TB | $29.99 | $299.99 | $1,499 |
 | pCloud Encryption add-on | $4.99 | $49.99 | $150 |
 
-Sources: [pCloud pricing](https://www.pcloud.com/cloud-storage-pricing-plans.html), [pCloud Encryption](https://www.pcloud.com/encrypted-cloud-storage.html). The pricing page also lists Family lifetime plans (2 TB for $549, 5 TB for $999, 10 TB for $1,399, each for up to 5 users) and marks pCloud Encryption as "Not included" on them. A "3in1 Bundle" ($759 lifetime, 3 TB, up to 5 users) lists pCloud Encryption as included. pCloud's terms say fees are exclusive of VAT and similar taxes.
+Sources: [pCloud pricing](https://www.pcloud.com/cloud-storage-pricing-plans.html), [pCloud Encryption](https://www.pcloud.com/encrypted-cloud-storage.html). pCloud also sells Family lifetime plans for up to 5 users. As of January 1, 2027, the [pCloud Family](https://www.pcloud.com/family) page lists Family 2 TB for $749 and Family 10 TB for $1,849, and does not say whether pCloud Encryption is included. *Updated January 1, 2027: this page previously listed older Family prices and a "3in1 Bundle" that pCloud no longer shows.* pCloud's terms say fees are exclusive of VAT and similar taxes.
 
 ### Proton Drive prices
 
@@ -118,7 +118,6 @@ Break-even is the one-time price divided by the yearly price. It assumes prices 
 | pCloud Premium Plus 2 TB + Encryption, lifetime vs annual | $649 | $149.98 | 4.3 years |
 | pCloud Premium 500 GB + Encryption lifetime vs Proton Unlimited (500 GB) | $369 | $119.88 | 3.1 years |
 | pCloud Premium 500 GB + Encryption lifetime vs Proton Drive Plus (200 GB) | $369 | $47.88 | 7.7 years |
-| pCloud 3in1 Bundle (3 TB, 5 users, Encryption included) vs Proton Family (3 TB, 6 users) | $759 | $299.88 | 2.5 years |
 
 How to read this:
 
@@ -176,7 +175,7 @@ There is no single winner. These are trade-offs, not rankings.
 - **You share encrypted files with other people.** Check current sharing limits for pCloud's Crypto folder; Proton supports end-to-end encrypted sharing links.
 - **You already pay for cloud storage.** Cryptomator or rclone crypt may meet the privacy goal without a new subscription.
 
-If you also want a private email provider, see our comparison of the [best private email providers](/articles/best-private-email-providers/). Whatever you choose, protect the account with a strong, unique password and two-factor authentication, and keep your own backup: if you lose a client-side encryption passphrase, the provider generally cannot recover it.
+If you also want a private email provider, see our comparison of the [best private email providers](/articles/best-private-email-providers/). For a direct comparison of Proton's email with Fastmail, covering encryption, mail apps, aliases, jurisdiction and prices, see [Proton Mail vs Fastmail](/articles/proton-mail-vs-fastmail/). Whatever you choose, protect the account with a strong, unique password and two-factor authentication, and keep your own backup: if you lose a client-side encryption passphrase, the provider generally cannot recover it.
 
 ## FAQ
 

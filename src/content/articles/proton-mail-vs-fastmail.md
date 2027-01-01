@@ -4,7 +4,7 @@ seoTitle: "Proton Mail vs Fastmail: Encryption, Apps, Prices"
 description: "Proton Mail vs Fastmail compared on zero-access encryption, metadata, Bridge vs IMAP and JMAP, search, aliases, domains, jurisdiction and prices."
 slug: proton-mail-vs-fastmail
 date: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 author: "ProofSift Research"
 target_query: "proton mail vs fastmail"
 category: "Privacy & Data Removal"
@@ -118,7 +118,7 @@ Both providers include calendars. Proton's plans page lists Proton Calendar with
 - **Proton:** custom domains require a paid plan. Mail Plus supports 1 custom email domain; Unlimited, Duo and Family support 3. A catch-all address can be set up "with any Proton paid plan".
 - **Fastmail:** custom domains are included on Individual, Duo and Family. Fastmail's domains page says: "You can add up to 100 domains in one account". Fastmail supports catch-all (wildcard) aliases, created by entering an asterisk as the alias on a custom domain.
 
-A custom domain also makes switching providers easier later, because you keep the address and change where it is hosted. For encrypted file storage from the same companies, see [Best Encrypted Cloud Storage](/articles/best-encrypted-cloud-storage/).
+A custom domain also makes switching providers easier later, because you keep the address and change where it is hosted. For encrypted file storage from the same companies, see [Best Encrypted Cloud Storage](/articles/best-encrypted-cloud-storage/). For a direct comparison of pCloud and Proton Drive on encryption, lifetime plans, prices and Linux, see [pCloud vs Proton Drive](/articles/pcloud-vs-proton-drive/).
 
 ## Jurisdiction and legal requests
 
